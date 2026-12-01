@@ -296,3 +296,7 @@ Repository 的 `scripts/pre-commit` 會實際強制文件同行：production cod
 此外，每次功能修正（含 bug fix）或新增功能都必須同步更新根目錄 `README.md`，即使不需要修改本架構文件；README 至少要反映該功能目前的行為、使用方式或限制。
 
 純函數內部實作、文案或不影響架構的局部 bug fix，不需要逐次更新本文件。
+
+### AI 財報月曆
+
+`src/app/api/data/ai-earnings/route.ts` 驗證登入後使用 server-only `FINNHUB_API_KEY` 擷取下一個自然月 Finnhub earnings calendar；`src/lib/earnings-calendar.ts` 以固定 AI 相關上市公司清單過濾並正規化，`/ai-earnings` 呈現月曆。來源失敗回 503，空清單不代表所有公司均無財報；此資料流不依賴或修改分析 JSON。
