@@ -20,7 +20,7 @@ export default function AiEarningsPage() {
     return () => controller.abort();
   }, []);
   return <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
-    <div className="mb-8"><p className="text-sm font-semibold tracking-widest text-indigo-600">EARNINGS CALENDAR</p><h1 className="mt-2 text-3xl font-bold text-slate-900">AI 公司財報月曆</h1><p className="mt-3 text-sm leading-6 text-slate-600">查看從今天起 30 天（包含今天）AI 相關上市公司的預定財報日期。日期與盤前／盤後時段以美國市場為準，可能變更，請以公司公告為準。</p></div>
+    <div className="mb-8"><p className="text-sm font-semibold tracking-widest text-indigo-600">EARNINGS CALENDAR</p><h1 className="mt-2 text-3xl font-bold text-slate-900">AI 公司財報月曆</h1><p className="mt-3 text-sm leading-6 text-slate-600">查看從今天起至兩個月後（含今天及結束日）AI 相關上市公司的預定財報日期。日期與盤前／盤後時段以美國市場為準，可能變更，請以公司公告為準。</p></div>
     {error && <div role="alert" className="rounded-xl border border-red-200 bg-red-50 p-5 text-red-700">{error}</div>}
     {!data && !error && <p className="text-slate-500">正在載入財報日期…</p>}
     {data && <section aria-label="財報月曆"><div className="mb-4 flex flex-wrap items-end justify-between gap-2"><h2 className="text-2xl font-semibold">{data.from} 至 {data.to}</h2><span className="text-sm text-slate-500">{data.events.length} 筆財報 · 資料來源：Finnhub</span></div>

@@ -2,12 +2,12 @@ export const AI_COMPANIES: Record<string, string> = {
   NVDA: "NVIDIA", AMD: "AMD", MSFT: "Microsoft", GOOGL: "Alphabet", META: "Meta", AMZN: "Amazon", AAPL: "Apple", AVGO: "Broadcom", TSM: "TSMC", ORCL: "Oracle", PLTR: "Palantir", CRM: "Salesforce", ADBE: "Adobe", AI: "C3.ai", INTC: "Intel", SMCI: "Super Micro Computer", ARM: "Arm", MU: "Micron", ASML: "ASML", SNOW: "Snowflake",
 };
 export type EarningsEvent = { symbol: string; name: string; date: string; time: "bmo" | "amc" | "unknown" };
-export function nextThirtyDays(now: Date) {
+export function nextTwoMonths(now: Date) {
   const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(now);
   const get = (type: string) => Number(parts.find(part => part.type === type)?.value);
   const first = new Date(Date.UTC(get("year"), get("month") - 1, get("day")));
-  const last = new Date(first);
-  last.setUTCDate(last.getUTCDate() + 29);
+  const lastDay = new Date(Date.UTC(get("year"), get("month") + 2, 0)).getUTCDate();
+  const last = new Date(Date.UTC(get("year"), get("month") + 1, Math.min(get("day"), lastDay)));
   return { from: first.toISOString().slice(0, 10), to: last.toISOString().slice(0, 10) };
 }
 export function calendarMonths(from: string, to: string): { year: number; month: number }[] {

@@ -1,13 +1,13 @@
 import { NextResponse } from "next/server";
 import { getServerPlan } from "@/lib/server-entitlement";
-import { nextThirtyDays, normalizeEarnings } from "@/lib/earnings-calendar";
+import { nextTwoMonths, normalizeEarnings } from "@/lib/earnings-calendar";
 
 export async function GET() {
   const plan = await getServerPlan();
   if (!plan) return NextResponse.json({ error: "請登入以查看財報月曆。" }, { status: 401 });
   const key = process.env.FINNHUB_API_KEY;
   if (!key) return NextResponse.json({ error: "財報資料來源尚未設定。" }, { status: 503 });
-  const range = nextThirtyDays(new Date());
+  const range = nextTwoMonths(new Date());
   try {
     const url = new URL("https://finnhub.io/api/v1/calendar/earnings");
     url.searchParams.set("from", range.from);
