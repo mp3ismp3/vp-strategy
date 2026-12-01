@@ -393,3 +393,7 @@ Action: PILOT BUY 10-25%
 3. **State Persistence** — Accumulation 狀態跨天累積，CI auto-commit
 4. **UI 與計算分離** — Scanner 存 JSON，UI 只讀
 5. **策略保留但分離** — VP/VWAP/Trend 信號偵測保留給 backtest 使用
+
+### AI 公司財報月曆
+
+登入後可從導覽列的「AI Earnings」（`/ai-earnings`）查看下一個自然月追蹤清單內 AI 相關上市公司的財報日期與盤前／盤後時段。伺服器需設定 `FINNHUB_API_KEY`；資料由 Finnhub 提供並快取一小時，來源未設定或不可用時頁面會顯示錯誤。清單不是所有 AI 公司，日期可能變更或尚未公布，請以公司公告為準。

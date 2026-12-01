@@ -37,6 +37,7 @@ export function Navbar() {
     { href: "/strategy", label: "Strategy" },
     { href: "/indicator", label: "Indicator" },
     { href: "/crypto-liquidity", label: "Crypto Liquidity" },
+    { href: "/ai-earnings", label: "AI Earnings" },
     { href: "/fusion", label: "Fusion" },
   ];
 
