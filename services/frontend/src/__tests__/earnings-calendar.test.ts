@@ -1,17 +1,18 @@
 import { describe, expect, it } from "vitest";
-import { nextMonth, calendarCells, normalizeEarnings } from "@/lib/earnings-calendar";
+import { nextTwoMonths, calendarMonths, calendarCells, normalizeEarnings } from "@/lib/earnings-calendar";
 
 describe("AI earnings calendar", () => {
-  it("handles year rollover and complete calendar weeks", () => {
-    expect(nextMonth(new Date("2026-12-15T12:00:00Z"))).toEqual({ year: 2027, month: 1, from: "2027-01-01", to: "2027-01-31" });
-    const cells = calendarCells(2027, 1);
-    expect(cells.length % 7).toBe(0);
-    expect(cells.filter(Boolean)).toHaveLength(31);
+  it("includes today through two calendar months later, clamping the final day", () => {
+    expect(nextTwoMonths(new Date("2026-12-15T12:00:00Z"))).toEqual({ from: "2026-12-15", to: "2027-02-15" });
+    expect(nextTwoMonths(new Date("2028-02-20T12:00:00Z"))).toEqual({ from: "2028-02-20", to: "2028-04-20" });
+    expect(calendarMonths("2026-12-15", "2027-02-15")).toEqual([{ year: 2026, month: 12 }, { year: 2027, month: 1 }, { year: 2027, month: 2 }]);
+    expect(nextTwoMonths(new Date("2027-12-31T12:00:00Z")).to).toBe("2028-02-29");
+    expect(calendarCells(2027, 1).filter(Boolean)).toHaveLength(31);
   });
-  it("uses the New York calendar at month boundaries", () => {
-    expect(nextMonth(new Date("2027-01-01T02:00:00Z")).from).toBe("2027-01-01");
-    expect(nextMonth(new Date("2027-07-01T03:30:00Z")).from).toBe("2027-07-01");
-    expect(nextMonth(new Date("2027-07-01T04:00:00Z")).from).toBe("2027-08-01");
+  it("uses New York's date around midnight and daylight saving time", () => {
+    expect(nextTwoMonths(new Date("2027-01-01T02:00:00Z")).from).toBe("2026-12-31");
+    expect(nextTwoMonths(new Date("2027-07-01T03:30:00Z")).from).toBe("2027-06-30");
+    expect(nextTwoMonths(new Date("2027-07-01T04:00:00Z")).from).toBe("2027-07-01");
   });
   it("filters companies and dates, deduplicates, and retains unknown release times", () => {
     const events = normalizeEarnings({ earningsCalendar: [

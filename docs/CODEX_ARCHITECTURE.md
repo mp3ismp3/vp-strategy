@@ -299,4 +299,4 @@ Repository 的 `scripts/pre-commit` 會實際強制文件同行：production cod
 
 ### AI 財報月曆
 
-`src/app/api/data/ai-earnings/route.ts` 驗證登入後使用 server-only `FINNHUB_API_KEY` 擷取下一個自然月 Finnhub earnings calendar；`src/lib/earnings-calendar.ts` 以固定 AI 相關上市公司清單過濾並正規化，`/ai-earnings` 呈現月曆。來源失敗回 503，空清單不代表所有公司均無財報；此資料流不依賴或修改分析 JSON。
+`src/app/api/data/ai-earnings/route.ts` 驗證登入後使用 server-only `FINNHUB_API_KEY` 擷取從美東今天起至兩個月後（含起訖日） Finnhub earnings calendar；`src/lib/earnings-calendar.ts` 以固定 AI 相關上市公司清單過濾並正規化，`/ai-earnings` 呈現月曆。來源失敗回 503，空清單不代表所有公司均無財報；此資料流不依賴或修改分析 JSON。

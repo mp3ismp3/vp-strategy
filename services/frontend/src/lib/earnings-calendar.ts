@@ -2,13 +2,22 @@ export const AI_COMPANIES: Record<string, string> = {
   NVDA: "NVIDIA", AMD: "AMD", MSFT: "Microsoft", GOOGL: "Alphabet", META: "Meta", AMZN: "Amazon", AAPL: "Apple", AVGO: "Broadcom", TSM: "TSMC", ORCL: "Oracle", PLTR: "Palantir", CRM: "Salesforce", ADBE: "Adobe", AI: "C3.ai", INTC: "Intel", SMCI: "Super Micro Computer", ARM: "Arm", MU: "Micron", ASML: "ASML", SNOW: "Snowflake",
 };
 export type EarningsEvent = { symbol: string; name: string; date: string; time: "bmo" | "amc" | "unknown" };
-export function nextMonth(now: Date) {
-  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "numeric" }).formatToParts(now);
-  const year = Number(parts.find(part => part.type === "year")?.value);
-  const month = Number(parts.find(part => part.type === "month")?.value);
-  const first = new Date(Date.UTC(year, month, 1));
-  const last = new Date(Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + 1, 0));
-  return { year: first.getUTCFullYear(), month: first.getUTCMonth() + 1, from: first.toISOString().slice(0, 10), to: last.toISOString().slice(0, 10) };
+export function nextTwoMonths(now: Date) {
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", year: "numeric", month: "numeric", day: "numeric" }).formatToParts(now);
+  const get = (type: string) => Number(parts.find(part => part.type === type)?.value);
+  const first = new Date(Date.UTC(get("year"), get("month") - 1, get("day")));
+  const lastDay = new Date(Date.UTC(get("year"), get("month") + 2, 0)).getUTCDate();
+  const last = new Date(Date.UTC(get("year"), get("month") + 1, Math.min(get("day"), lastDay)));
+  return { from: first.toISOString().slice(0, 10), to: last.toISOString().slice(0, 10) };
+}
+export function calendarMonths(from: string, to: string): { year: number; month: number }[] {
+  const cursor = new Date(`${from.slice(0, 7)}-01T00:00:00Z`);
+  const months = [];
+  while (cursor.toISOString().slice(0, 7) <= to.slice(0, 7)) {
+    months.push({ year: cursor.getUTCFullYear(), month: cursor.getUTCMonth() + 1 });
+    cursor.setUTCMonth(cursor.getUTCMonth() + 1);
+  }
+  return months;
 }
 export function calendarCells(year: number, month: number): (number | null)[] {
   const start = new Date(Date.UTC(year, month - 1, 1)).getUTCDay();
