@@ -2,12 +2,11 @@
   "WEN": {
     "phase": "UNKNOWN",
     "tier": "confirmed",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
       13,
       13,
-      13,
       12,
       14,
       14,
@@ -34,15 +33,16 @@
       13,
       13,
       12,
-      11
+      11,
+      13
     ],
     "entered_date": "2026-10-14",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 5.894706062047952,
     "support_dynamic": 5.954248129877807,
     "resistance": 9.890000343322754,
     "promote_streak": 0,
-    "demote_streak": 1,
+    "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [
@@ -60,12 +60,11 @@
     "phase_back_count": 0
   },
   "DIS": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
     "decay_score": 15.0,
     "raw_score": 15,
     "raw_history": [
-      11,
       13,
       13,
       13,
@@ -94,12 +93,13 @@
       14,
       16,
       15,
+      15,
       15
     ],
     "entered_date": "2026-11-03",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 91.77700459094854,
-    "support_dynamic": 115.23475989369035,
+    "support_dynamic": 123.58999633789062,
     "resistance": 133.35399878738974,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -126,8 +126,8 @@
   "TMF": {
     "phase": "D",
     "tier": "confirmed",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 12.0,
+    "raw_score": 12,
     "raw_history": [
       9,
       11,
@@ -150,97 +150,14 @@
       13,
       11,
       13,
-      11
+      11,
+      12
     ],
     "entered_date": "2026-11-21",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 24.520000457763672,
     "support_dynamic": 27.780000686645508,
     "resistance": 30.68000030517578,
-    "promote_streak": 0,
-    "demote_streak": 1,
-    "failing": false,
-    "fail_days": 0,
-    "triggers_fired": [],
-    "removed_reason": null,
-    "pending_triggers": [],
-    "phase_back_count": 0
-  },
-  "SOXL": {
-    "phase": "D",
-    "tier": "watch",
-    "decay_score": 5.0,
-    "raw_score": 5,
-    "raw_history": [
-      7,
-      5,
-      4,
-      4,
-      5,
-      5,
-      5,
-      5,
-      5,
-      5,
-      5,
-      5,
-      5,
-      5,
-      6,
-      5,
-      5,
-      7,
-      5,
-      4,
-      5
-    ],
-    "entered_date": "2026-11-24",
-    "last_updated": "2026-12-23",
-    "support_primary": 24.610000610351562,
-    "support_dynamic": 30.1200008392334,
-    "resistance": 48.66999816894531,
-    "promote_streak": 0,
-    "demote_streak": 0,
-    "failing": false,
-    "fail_days": 0,
-    "triggers_fired": [],
-    "removed_reason": null,
-    "pending_triggers": [],
-    "phase_back_count": 0
-  },
-  "UVXY": {
-    "phase": "D",
-    "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
-    "raw_history": [
-      9,
-      6,
-      7,
-      7,
-      7,
-      7,
-      6,
-      6,
-      7,
-      8,
-      7,
-      7,
-      9,
-      8,
-      9,
-      9,
-      10,
-      8,
-      7,
-      7,
-      8
-    ],
-    "entered_date": "2026-11-24",
-    "last_updated": "2026-12-23",
-    "support_primary": 15.84000015258789,
-    "support_dynamic": 17.639999389648438,
-    "resistance": 32.54999923706055,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -275,12 +192,13 @@
       9,
       9,
       10,
+      9,
       9
     ],
     "entered_date": "2026-11-25",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 11.619999885559082,
-    "support_dynamic": 14.125,
+    "support_dynamic": 13.559000015258789,
     "resistance": 16.280000686645508,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -292,7 +210,7 @@
     "phase_back_count": 0
   },
   "DKNG": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
     "decay_score": 8.0,
     "raw_score": 8,
@@ -316,12 +234,13 @@
       4,
       8,
       8,
+      8,
       8
     ],
     "entered_date": "2026-11-25",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 15.404999732971191,
-    "support_dynamic": 15.425000190734863,
+    "support_dynamic": 15.404999732971191,
     "resistance": 18.309999465942383,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -338,10 +257,10 @@
     "phase_back_count": 0
   },
   "PAYP": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 8.25,
-    "raw_score": 8,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       7,
       7,
@@ -361,10 +280,11 @@
       12,
       11,
       11,
-      8
+      8,
+      9
     ],
     "entered_date": "2026-11-26",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 11.609999656677246,
     "support_dynamic": 12.569999694824219,
     "resistance": 13.949999809265137,
@@ -375,12 +295,12 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "STRC": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 5.1,
+    "decay_score": 5.0,
     "raw_score": 5,
     "raw_history": [
       7,
@@ -399,13 +319,14 @@
       5,
       5,
       6,
+      5,
       5
     ],
     "entered_date": "2026-11-28",
-    "last_updated": "2026-12-23",
-    "support_primary": 67.1013770509817,
-    "support_dynamic": 85.87130109974245,
-    "resistance": 98.48906925322423,
+    "last_updated": "2026-12-24",
+    "support_primary": 67.08055032315708,
+    "support_dynamic": 87.65203620097321,
+    "resistance": 98.45850492720794,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -437,10 +358,11 @@
       7,
       4,
       4,
+      4,
       4
     ],
     "entered_date": "2026-11-28",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 80.39580747714912,
     "support_dynamic": 85.7300033569336,
     "resistance": 95.69999694824219,
@@ -474,10 +396,11 @@
       7,
       7,
       7,
+      10,
       10
     ],
     "entered_date": "2026-12-01",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 297.3800048828125,
     "support_dynamic": 343.6000061035156,
     "resistance": 430.5,
@@ -511,11 +434,12 @@
       11,
       11,
       11,
+      11,
       11
     ],
     "entered_date": "2026-12-01",
-    "last_updated": "2026-12-23",
-    "support_primary": 214.60000610351562,
+    "last_updated": "2026-12-24",
+    "support_primary": 216.0399932861328,
     "support_dynamic": 303.6400146484375,
     "resistance": 389.0,
     "promote_streak": 0,
@@ -533,7 +457,7 @@
     "phase_back_count": 0
   },
   "FTNT": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 11.0,
     "raw_score": 11,
@@ -553,10 +477,11 @@
       10,
       10,
       11,
+      11,
       11
     ],
     "entered_date": "2026-12-01",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 118.62000274658203,
     "support_dynamic": 165.5,
     "resistance": 186.3699951171875,
@@ -567,13 +492,13 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "ESTC": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 4.33,
-    "raw_score": 4,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       6,
@@ -589,10 +514,11 @@
       7,
       6,
       5,
-      4
+      4,
+      7
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 53.040000915527344,
     "support_dynamic": 72.5,
     "resistance": 85.94999694824219,
@@ -625,10 +551,11 @@
       6,
       5,
       5,
+      5,
       5
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 156.25999450683594,
     "support_dynamic": 190.9499969482422,
     "resistance": 216.63499450683594,
@@ -647,10 +574,10 @@
     "phase_back_count": 0
   },
   "TLN": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       8,
       10,
@@ -666,10 +593,11 @@
       10,
       11,
       11,
-      11
+      11,
+      10
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 279.7699890136719,
     "support_dynamic": 352.6499938964844,
     "resistance": 400.7149963378906,
@@ -680,13 +608,13 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "GEV": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       8,
       5,
@@ -702,10 +630,11 @@
       9,
       10,
       12,
-      10
+      10,
+      9
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 671.7899780273438,
     "support_dynamic": 681.7999877929688,
     "resistance": 869.9299926757812,
@@ -738,10 +667,11 @@
       12,
       13,
       13,
+      13,
       13
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 89.98999786376953,
     "support_dynamic": 89.98999786376953,
     "resistance": 103.18000030517578,
@@ -757,8 +687,8 @@
   "ISRG": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 7.65,
-    "raw_score": 6,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       7,
       6,
@@ -774,10 +704,11 @@
       7,
       10,
       9,
-      6
+      6,
+      7
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 328.57000732421875,
     "support_dynamic": 394.4700012207031,
     "resistance": 485.8500061035156,
@@ -815,10 +746,11 @@
       10,
       9,
       10,
+      8,
       8
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 8.350000381469727,
     "support_dynamic": 10.630000114440918,
     "resistance": 16.540000915527344,
@@ -841,10 +773,10 @@
     "phase_back_count": 0
   },
   "PANW": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       8,
       8,
@@ -859,11 +791,12 @@
       9,
       10,
       11,
-      11
+      11,
+      10
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-23",
-    "support_primary": 282.5199890136719,
+    "last_updated": "2026-12-24",
+    "support_primary": 284.2799987792969,
     "support_dynamic": 420.489990234375,
     "resistance": 481.239990234375,
     "promote_streak": 0,
@@ -873,7 +806,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "ZS": {
     "phase": "D",
@@ -894,10 +827,11 @@
       10,
       9,
       9,
+      7,
       7
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 122.1500015258789,
     "support_dynamic": 247.7100067138672,
     "resistance": 309.5799865722656,
@@ -913,8 +847,8 @@
   "WDAY": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 5.0,
-    "raw_score": 5,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       8,
       6,
@@ -929,11 +863,12 @@
       6,
       6,
       5,
-      5
+      5,
+      6
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-23",
-    "support_primary": 113.27999877929688,
+    "last_updated": "2026-12-24",
+    "support_primary": 113.51000213623047,
     "support_dynamic": 172.6300048828125,
     "resistance": 185.97999572753906,
     "promote_streak": 0,
@@ -948,8 +883,8 @@
   "CIEN": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       9,
       7,
@@ -964,10 +899,11 @@
       7,
       6,
       7,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 216.8699951171875,
     "support_dynamic": 227.39999389648438,
     "resistance": 303.25,
@@ -999,10 +935,11 @@
       6,
       6,
       7,
+      6,
       6
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 11.619999885559082,
     "support_dynamic": 11.619999885559082,
     "resistance": 30.1299991607666,
@@ -1016,10 +953,10 @@
     "phase_back_count": 0
   },
   "RKLB": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       4,
@@ -1034,12 +971,13 @@
       11,
       12,
       11,
-      10
+      10,
+      8
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 42.119998931884766,
-    "support_dynamic": 42.119998931884766,
+    "support_dynamic": 50.52000045776367,
     "resistance": 61.439998626708984,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1051,7 +989,7 @@
     "phase_back_count": 0
   },
   "NVDA": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
     "decay_score": 7.0,
     "raw_score": 7,
@@ -1068,12 +1006,13 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 118.25,
-    "support_dynamic": 124.30133382822393,
+    "support_dynamic": 118.25,
     "resistance": 171.22632532588216,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1107,11 +1046,12 @@
       10,
       9,
       9,
+      9,
       9
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-23",
-    "support_primary": 14.520000457763672,
+    "last_updated": "2026-12-24",
+    "support_primary": 14.824999809265137,
     "support_dynamic": 29.69499969482422,
     "resistance": 34.189998626708984,
     "promote_streak": 0,
@@ -1141,10 +1081,11 @@
       6,
       6,
       6,
+      7,
       7
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 508.1099853515625,
     "support_dynamic": 528.0,
     "resistance": 604.6699829101562,
@@ -1175,10 +1116,11 @@
       8,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 275.3377606559402,
     "support_dynamic": 328.15013361566787,
     "resistance": 363.3599853515625,
@@ -1208,10 +1150,11 @@
       8,
       6,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-08",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 117.80000305175781,
     "support_dynamic": 138.97000122070312,
     "resistance": 165.75999450683594,
@@ -1241,12 +1184,13 @@
       7,
       8,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-08",
-    "last_updated": "2026-12-23",
-    "support_primary": 78.91808078534625,
-    "support_dynamic": 93.61000061035156,
+    "last_updated": "2026-12-24",
+    "support_primary": 79.05648623969266,
+    "support_dynamic": 91.69000244140625,
     "resistance": 97.19000244140625,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1258,10 +1202,10 @@
     "phase_back_count": 0
   },
   "TXN": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -1274,10 +1218,11 @@
       10,
       10,
       8,
-      7
+      7,
+      8
     ],
     "entered_date": "2026-12-08",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 244.80999755859375,
     "support_dynamic": 258.7300109863281,
     "resistance": 297.6099853515625,
@@ -1288,7 +1233,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "PLTR": {
     "phase": "D",
@@ -1306,10 +1251,11 @@
       8,
       9,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 106.37000274658203,
     "support_dynamic": 173.11000061035156,
     "resistance": 210.97000122070312,
@@ -1323,7 +1269,7 @@
     "phase_back_count": 0
   },
   "INTU": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 7.0,
     "raw_score": 7,
@@ -1338,12 +1284,13 @@
       4,
       6,
       5,
+      7,
       7
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 250.92291293828802,
-    "support_dynamic": 263.1300048828125,
+    "support_dynamic": 264.4599914550781,
     "resistance": 290.7200012207031,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1355,10 +1302,10 @@
     "phase_back_count": 0
   },
   "ANET": {
-    "phase": "E",
+    "phase": "D",
     "tier": "confirmed",
-    "decay_score": 15.0,
-    "raw_score": 15,
+    "decay_score": 14.0,
+    "raw_score": 14,
     "raw_history": [
       9,
       10,
@@ -1370,10 +1317,11 @@
       13,
       13,
       14,
-      15
+      15,
+      14
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 154.50999450683594,
     "support_dynamic": 184.58999633789062,
     "resistance": 204.66000366210938,
@@ -1384,13 +1332,13 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "WDC": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       8,
@@ -1402,10 +1350,11 @@
       7,
       8,
       9,
-      10
+      10,
+      8
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 244.64010207877496,
     "support_dynamic": 288.9100036621094,
     "resistance": 344.6170167962435,
@@ -1421,7 +1370,7 @@
     ],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "AAPL": {
     "phase": "D",
@@ -1438,12 +1387,13 @@
       5,
       7,
       6,
+      5,
       5
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
-    "support_primary": 273.30646750291004,
-    "support_dynamic": 340.55999755859375,
+    "last_updated": "2026-12-24",
+    "support_primary": 273.3064371406088,
+    "support_dynamic": 323.20001220703125,
     "resistance": 354.70001220703125,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1452,13 +1402,13 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 0
+    "phase_back_count": 1
   },
   "QCOM": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 5.25,
+    "raw_score": 4,
     "raw_history": [
       7,
       7,
@@ -1469,11 +1419,12 @@
       6,
       8,
       7,
-      7
+      7,
+      4
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
-    "support_primary": 141.33173430755048,
+    "last_updated": "2026-12-24",
+    "support_primary": 141.33171992259136,
     "support_dynamic": 145.82000732421875,
     "resistance": 180.45794308214693,
     "promote_streak": 0,
@@ -1500,10 +1451,11 @@
       11,
       11,
       11,
+      11,
       11
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 250.8300018310547,
     "support_dynamic": 250.8300018310547,
     "resistance": 277.2099914550781,
@@ -1519,8 +1471,8 @@
   "DELL": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       6,
@@ -1531,10 +1483,11 @@
       6,
       8,
       8,
-      7
+      7,
+      8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 265.0,
     "support_dynamic": 295.010009765625,
     "resistance": 387.489990234375,
@@ -1550,8 +1503,8 @@
   "HPE": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       8,
       8,
@@ -1562,10 +1515,11 @@
       10,
       10,
       10,
-      10
+      10,
+      11
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 36.906537785735495,
     "support_dynamic": 41.08000183105469,
     "resistance": 48.554416353249316,
@@ -1581,8 +1535,8 @@
   "VRT": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       7,
       6,
@@ -1593,10 +1547,11 @@
       9,
       9,
       9,
-      8
+      8,
+      9
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 160.02999877929688,
     "support_dynamic": 166.16000366210938,
     "resistance": 211.97500610351562,
@@ -1610,7 +1565,7 @@
     "phase_back_count": 0
   },
   "VST": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 9.0,
     "raw_score": 9,
@@ -1624,13 +1579,14 @@
       8,
       8,
       10,
+      9,
       9
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
-    "support_primary": 110.88999938964844,
-    "support_dynamic": 123.23999786376953,
-    "resistance": 138.2949981689453,
+    "last_updated": "2026-12-24",
+    "support_primary": 110.71796935325865,
+    "support_dynamic": 123.04880494538529,
+    "resistance": 138.08044956276805,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -1638,12 +1594,12 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "XYZ": {
-    "phase": "B",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 8.5,
+    "decay_score": 8.0,
     "raw_score": 8,
     "raw_history": [
       7,
@@ -1655,12 +1611,13 @@
       4,
       9,
       10,
+      8,
       8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 69.41999816894531,
-    "support_dynamic": 69.41999816894531,
+    "support_dynamic": 71.91999816894531,
     "resistance": 82.2300033569336,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1674,8 +1631,8 @@
   "SHOP": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       7,
@@ -1686,13 +1643,14 @@
       8,
       7,
       9,
-      9
+      9,
+      11
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 106.72000122070312,
     "support_dynamic": 122.83000183105469,
-    "resistance": 174.32000732421875,
+    "resistance": 177.63999938964844,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -1703,10 +1661,10 @@
     "phase_back_count": 0
   },
   "EWJ": {
-    "phase": "B",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -1717,12 +1675,13 @@
       7,
       8,
       8,
-      7
+      7,
+      8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 82.94344676393102,
-    "support_dynamic": 82.94344676393102,
+    "support_dynamic": 84.47000122070312,
     "resistance": 91.53858041523569,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1734,10 +1693,10 @@
     "phase_back_count": 0
   },
   "FLNC": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       8,
       7,
@@ -1748,10 +1707,11 @@
       9,
       9,
       10,
-      10
+      10,
+      9
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 3.4100000858306885,
     "support_dynamic": 4.809999942779541,
     "resistance": 5.96999979019165,
@@ -1767,13 +1727,13 @@
     ],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "GDX": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 6.0,
+    "raw_score": 4,
     "raw_history": [
       7,
       7,
@@ -1784,12 +1744,13 @@
       8,
       10,
       9,
-      8
+      8,
+      4
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 67.21782636540904,
-    "support_dynamic": 67.21782636540904,
+    "support_dynamic": 73.43197962975162,
     "resistance": 83.47557312498554,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -1803,8 +1764,8 @@
   "INTW": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       7,
       6,
@@ -1815,10 +1776,11 @@
       6,
       7,
       6,
-      7
+      7,
+      9
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 3.8239998817443848,
     "support_dynamic": 4.065000057220459,
     "resistance": 6.460000038146973,
@@ -1846,10 +1808,11 @@
       7,
       5,
       5,
+      7,
       7
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 4.400000095367432,
     "support_dynamic": 5.559999942779541,
     "resistance": 8.960000038146973,
@@ -1865,8 +1828,8 @@
   "LYTE": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       6,
@@ -1877,10 +1840,11 @@
       9,
       9,
       10,
-      10
+      10,
+      8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 11.970000267028809,
     "support_dynamic": 13.949999809265137,
     "resistance": 17.18000030517578,
@@ -1908,13 +1872,14 @@
       7,
       6,
       6,
+      8,
       8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 35.94113246699077,
     "support_dynamic": 46.029998779296875,
-    "resistance": 59.119998931884766,
+    "resistance": 58.470001220703125,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -1939,10 +1904,11 @@
       9,
       7,
       5,
+      5,
       5
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 32.90999984741211,
     "support_dynamic": 35.7599983215332,
     "resistance": 39.310001373291016,
@@ -1969,10 +1935,11 @@
       4,
       4,
       4,
+      7,
       7
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 1235.0999755859375,
     "support_dynamic": 1245.8699951171875,
     "resistance": 1379.1700439453125,
@@ -1988,8 +1955,8 @@
   "KLAC": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 6.0,
+    "raw_score": 5,
     "raw_history": [
       7,
       7,
@@ -1999,10 +1966,11 @@
       7,
       10,
       8,
-      8
+      8,
+      5
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 122.38999938964844,
     "support_dynamic": 132.64999389648438,
     "resistance": 156.89999389648438,
@@ -2018,8 +1986,8 @@
   "PWR": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       9,
       9,
@@ -2029,10 +1997,11 @@
       10,
       10,
       10,
-      11
+      11,
+      10
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 502.0400085449219,
     "support_dynamic": 578.969970703125,
     "resistance": 701.3300170898438,
@@ -2048,8 +2017,8 @@
   "ALAB": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       7,
@@ -2059,10 +2028,11 @@
       4,
       5,
       5,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 167.13999938964844,
     "support_dynamic": 174.36000061035156,
     "resistance": 232.4499969482422,
@@ -2076,10 +2046,10 @@
     "phase_back_count": 0
   },
   "APP": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
       11,
       11,
@@ -2089,27 +2059,28 @@
       11,
       11,
       11,
-      11
+      11,
+      13
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 225.19000244140625,
     "support_dynamic": 378.0,
     "resistance": 438.2099914550781,
-    "promote_streak": 0,
+    "promote_streak": 1,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "EBAY": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 4.25,
-    "raw_score": 3,
+    "decay_score": 4.0,
+    "raw_score": 4,
     "raw_history": [
       8,
       6,
@@ -2119,10 +2090,11 @@
       2,
       5,
       5,
-      3
+      3,
+      4
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 96.0,
     "support_dynamic": 115.42584297670047,
     "resistance": 127.37125388600914,
@@ -2138,8 +2110,8 @@
   "NFLX": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       7,
       10,
@@ -2149,10 +2121,11 @@
       6,
       8,
       9,
-      9
+      9,
+      10
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 56.560001373291016,
     "support_dynamic": 57.95000076293945,
     "resistance": 62.709999084472656,
@@ -2168,8 +2141,8 @@
   "SHAZ": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 10.2,
-    "raw_score": 9,
+    "decay_score": 8.67,
+    "raw_score": 7,
     "raw_history": [
       8,
       7,
@@ -2179,10 +2152,11 @@
       11,
       11,
       12,
-      9
+      9,
+      7
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 14.609999656677246,
     "support_dynamic": 14.609999656677246,
     "resistance": 28.8799991607666,
@@ -2198,8 +2172,8 @@
   "SNXX": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       7,
       7,
@@ -2209,10 +2183,11 @@
       7,
       8,
       8,
-      8
+      8,
+      9
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 9.4399995803833,
     "support_dynamic": 13.425000190734863,
     "resistance": 23.360000610351562,
@@ -2226,10 +2201,10 @@
     "phase_back_count": 0
   },
   "SPCX": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       7,
       10,
@@ -2239,10 +2214,11 @@
       10,
       11,
       10,
-      9
+      9,
+      10
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 104.83000183105469,
     "support_dynamic": 126.87999725341797,
     "resistance": 147.60000610351562,
@@ -2253,7 +2229,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "SQQQ": {
     "phase": "D",
@@ -2269,10 +2245,11 @@
       7,
       5,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 31.420000076293945,
     "support_dynamic": 40.79999923706055,
     "resistance": 50.70000076293945,
@@ -2286,10 +2263,10 @@
     "phase_back_count": 0
   },
   "AMZN": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       4,
@@ -2298,12 +2275,13 @@
       4,
       8,
       10,
-      9
+      9,
+      11
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 229.36000061035156,
-    "support_dynamic": 235.9600067138672,
+    "support_dynamic": 245.55999755859375,
     "resistance": 267.0,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2327,10 +2305,11 @@
       6,
       7,
       8,
+      7,
       7
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 171.25673494340157,
     "support_dynamic": 171.25673494340157,
     "resistance": 214.38999938964844,
@@ -2349,10 +2328,10 @@
     "phase_back_count": 0
   },
   "ETN": {
-    "phase": "B",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       8,
       7,
@@ -2361,12 +2340,13 @@
       9,
       10,
       10,
-      10
+      10,
+      8
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 301.42999267578125,
-    "support_dynamic": 301.42999267578125,
+    "support_dynamic": 305.5,
     "resistance": 362.95001220703125,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2378,10 +2358,10 @@
     "phase_back_count": 0
   },
   "SERV": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.1,
+    "raw_score": 4,
     "raw_history": [
       7,
       7,
@@ -2390,12 +2370,13 @@
       8,
       5,
       7,
-      6
+      6,
+      4
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 1.7000000476837158,
-    "support_dynamic": 2.0299999713897705,
+    "support_dynamic": 1.7000000476837158,
     "resistance": 2.809999942779541,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2416,10 +2397,10 @@
     "phase_back_count": 0
   },
   "IONQ": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -2428,10 +2409,11 @@
       7,
       8,
       8,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 20.280000686645508,
     "support_dynamic": 27.850000381469727,
     "resistance": 36.220001220703125,
@@ -2442,13 +2424,13 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "QUBT": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 8.5,
-    "raw_score": 8,
+    "decay_score": 6.38,
+    "raw_score": 6,
     "raw_history": [
       7,
       7,
@@ -2457,12 +2439,13 @@
       7,
       9,
       10,
-      8
+      8,
+      6
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 3.9800000190734863,
-    "support_dynamic": 3.9800000190734863,
+    "support_dynamic": 4.954999923706055,
     "resistance": 6.360000133514404,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2476,8 +2459,8 @@
   "POET": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 5.0,
-    "raw_score": 5,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       6,
@@ -2486,10 +2469,11 @@
       7,
       5,
       5,
-      5
+      5,
+      6
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 3.200000047683716,
     "support_dynamic": 3.6500000953674316,
     "resistance": 4.96999979019165,
@@ -2503,10 +2487,10 @@
     "phase_back_count": 0
   },
   "FLEX": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 8.25,
+    "raw_score": 8,
     "raw_history": [
       8,
       9,
@@ -2515,10 +2499,11 @@
       10,
       11,
       11,
-      11
+      11,
+      8
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 60.93000030517578,
     "support_dynamic": 66.45999908447266,
     "resistance": 83.61000061035156,
@@ -2530,17 +2515,21 @@
       {
         "type": "SOS_BREAKOUT",
         "date": "2026-12-23"
+      },
+      {
+        "type": "SOS_BREAKOUT",
+        "date": "2026-12-24"
       }
     ],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "HOOD": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       7,
       7,
@@ -2549,12 +2538,13 @@
       7,
       8,
       8,
-      8
+      8,
+      9
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 61.2599983215332,
-    "support_dynamic": 61.2599983215332,
+    "support_dynamic": 62.900001525878906,
     "resistance": 75.30000305175781,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2568,8 +2558,8 @@
   "RIVN": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       7,
@@ -2578,10 +2568,11 @@
       8,
       7,
       9,
-      8
+      8,
+      7
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 10.284000396728516,
     "support_dynamic": 10.789999961853027,
     "resistance": 12.819999694824219,
@@ -2607,10 +2598,11 @@
       7,
       8,
       8,
+      8,
       8
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 67.0199966430664,
     "support_dynamic": 82.11000061035156,
     "resistance": 106.47599792480469,
@@ -2624,7 +2616,7 @@
     "phase_back_count": 0
   },
   "V": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 11.0,
     "raw_score": 11,
@@ -2636,12 +2628,13 @@
       5,
       8,
       9,
+      11,
       11
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 326.00977108281137,
-    "support_dynamic": 400.739990234375,
+    "support_dynamic": 412.55999755859375,
     "resistance": 441.489990234375,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2658,10 +2651,10 @@
     "phase_back_count": 0
   },
   "XBI": {
-    "phase": "B",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       8,
       11,
@@ -2670,12 +2663,13 @@
       9,
       7,
       7,
-      10
+      10,
+      9
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 139.8699951171875,
-    "support_dynamic": 139.8699951171875,
+    "support_dynamic": 153.60000610351562,
     "resistance": 166.6199951171875,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2687,7 +2681,7 @@
     "phase_back_count": 0
   },
   "ARM": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 8.0,
     "raw_score": 8,
@@ -2698,10 +2692,11 @@
       4,
       4,
       6,
+      8,
       8
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 143.5500030517578,
     "support_dynamic": 148.69000244140625,
     "resistance": 185.8699951171875,
@@ -2712,13 +2707,13 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "LITE": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       8,
@@ -2726,10 +2721,11 @@
       10,
       8,
       9,
-      9
+      9,
+      7
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 430.2430114746094,
     "support_dynamic": 524.030029296875,
     "resistance": 635.1599731445312,
@@ -2742,39 +2738,11 @@
     "pending_triggers": [],
     "phase_back_count": 0
   },
-  "TWLO": {
-    "phase": "UNKNOWN",
-    "tier": "watch",
-    "decay_score": 4.0,
-    "raw_score": 4,
-    "raw_history": [
-      7,
-      5,
-      5,
-      5,
-      5,
-      4,
-      4
-    ],
-    "entered_date": "2026-12-15",
-    "last_updated": "2026-12-23",
-    "support_primary": 164.47000122070312,
-    "support_dynamic": 164.47000122070312,
-    "resistance": 195.80999755859375,
-    "promote_streak": 0,
-    "demote_streak": 0,
-    "failing": false,
-    "fail_days": 0,
-    "triggers_fired": [],
-    "removed_reason": null,
-    "pending_triggers": [],
-    "phase_back_count": 0
-  },
   "BSP": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       8,
       8,
@@ -2782,10 +2750,11 @@
       8,
       8,
       8,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 30.110000610351562,
     "support_dynamic": 38.970001220703125,
     "resistance": 48.119998931884766,
@@ -2815,11 +2784,12 @@
       7,
       8,
       9,
+      7,
       7
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-23",
-    "support_primary": 1076.3693645582832,
+    "last_updated": "2026-12-24",
+    "support_primary": 1098.071931556296,
     "support_dynamic": 1341.4599609375,
     "resistance": 1451.260009765625,
     "promote_streak": 0,
@@ -2832,9 +2802,9 @@
     "phase_back_count": 0
   },
   "SONY": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.75,
+    "decay_score": 6.0,
     "raw_score": 6,
     "raw_history": [
       7,
@@ -2843,12 +2813,13 @@
       7,
       7,
       9,
+      6,
       6
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 19.31999969482422,
-    "support_dynamic": 25.0,
+    "support_dynamic": 24.549999237060547,
     "resistance": 28.649999618530273,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2862,8 +2833,8 @@
   "TBT": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       8,
       7,
@@ -2871,10 +2842,11 @@
       9,
       2,
       6,
-      7
+      7,
+      8
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 33.56151297517767,
     "support_dynamic": 37.40999984741211,
     "resistance": 39.97999954223633,
@@ -2890,18 +2862,19 @@
   "MU": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       7,
       8,
       8,
       8,
       8,
-      8
+      8,
+      7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 548.1300048828125,
     "support_dynamic": 653.8800048828125,
     "resistance": 990.0,
@@ -2915,49 +2888,51 @@
     "phase_back_count": 0
   },
   "AVGO": {
-    "phase": "E",
+    "phase": "D",
     "tier": "confirmed",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       9,
       10,
       11,
       11,
       13,
-      12
+      12,
+      11
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 277.48816381263833,
     "support_dynamic": 300.19626886653197,
     "resistance": 345.4228395401238,
     "promote_streak": 0,
-    "demote_streak": 0,
+    "demote_streak": 1,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "SPY": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
       7,
       8,
       8,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 684.518244960315,
-    "support_dynamic": 684.518244960315,
+    "support_dynamic": 685.5250066012517,
     "resistance": 738.9109510166609,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2969,20 +2944,21 @@
     "phase_back_count": 0
   },
   "BOT": {
-    "phase": "D",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.1,
+    "raw_score": 5,
     "raw_history": [
       8,
       8,
       5,
       3,
       5,
-      6
+      6,
+      5
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 16.31999969482422,
     "support_dynamic": 17.0,
     "resistance": 24.079999923706055,
@@ -3007,18 +2983,19 @@
   "DRAM": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       8,
       9,
       9,
       10,
-      9
+      9,
+      7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 31.920000076293945,
     "support_dynamic": 38.369998931884766,
     "resistance": 44.900001525878906,
@@ -3034,18 +3011,19 @@
   "EWT": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       9,
       9,
       6,
       5,
       7,
-      6
+      6,
+      8
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 67.32808887111592,
     "support_dynamic": 70.91999816894531,
     "resistance": 85.46011706680272,
@@ -3069,10 +3047,11 @@
       6,
       6,
       7,
+      9,
       9
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 108.09168057446914,
     "support_dynamic": 118.4800033569336,
     "resistance": 137.8792643853975,
@@ -3096,10 +3075,11 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 11.069999694824219,
     "support_dynamic": 11.069999694824219,
     "resistance": 17.170000076293945,
@@ -3115,18 +3095,19 @@
   "NVO": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 4.91,
-    "raw_score": 3,
+    "decay_score": 4.17,
+    "raw_score": 4,
     "raw_history": [
       7,
       7,
       8,
       6,
       4,
-      3
+      3,
+      4
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 36.849998474121094,
     "support_dynamic": 37.75,
     "resistance": 42.16999816894531,
@@ -3140,20 +3121,21 @@
     "phase_back_count": 0
   },
   "SOXS": {
-    "phase": "UNKNOWN",
+    "phase": "C",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       9,
       12,
       8,
       8,
       9,
-      10
+      10,
+      11
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 28.459999084472656,
     "support_dynamic": 37.75,
     "resistance": 55.2400016784668,
@@ -3177,12 +3159,13 @@
       7,
       9,
       9,
+      8,
       8
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 183.86000061035156,
-    "support_dynamic": 200.00999450683594,
+    "support_dynamic": 197.5399932861328,
     "resistance": 244.80999755859375,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -3191,7 +3174,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 0
+    "phase_back_count": 1
   },
   "WMT": {
     "phase": "UNKNOWN",
@@ -3204,10 +3187,11 @@
       6,
       6,
       8,
+      8,
       8
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 101.94671859133607,
     "support_dynamic": 123.02468507306078,
     "resistance": 132.92495698284353,
@@ -3223,17 +3207,18 @@
   "TSM": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.1,
+    "raw_score": 4,
     "raw_history": [
       7,
       8,
       5,
       6,
-      6
+      6,
+      4
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 317.29998779296875,
     "support_dynamic": 317.29998779296875,
     "resistance": 380.6844459206099,
@@ -3249,17 +3234,18 @@
   "ORCL": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 9.35,
+    "raw_score": 9,
     "raw_history": [
       7,
       11,
       10,
       11,
-      11
+      11,
+      9
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 92.2699966430664,
     "support_dynamic": 92.2699966430664,
     "resistance": 130.77000427246094,
@@ -3275,17 +3261,18 @@
   "QQQ": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       7,
       5,
       8,
       8,
-      8
+      8,
+      7
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 606.681245748408,
     "support_dynamic": 625.2488661636685,
     "resistance": 674.2932449350174,
@@ -3308,10 +3295,11 @@
       8,
       8,
       8,
+      8,
       8
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 136.8800048828125,
     "support_dynamic": 170.91000366210938,
     "resistance": 234.14999389648438,
@@ -3327,17 +3315,18 @@
   "NOK": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       8,
       6,
       9,
       9,
-      10
+      10,
+      9
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 6.809999942779541,
     "support_dynamic": 7.400000095367432,
     "resistance": 8.390000343322754,
@@ -3353,16 +3342,17 @@
   "CRWV": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       9,
       8,
-      8
+      8,
+      7
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 37.400001525878906,
     "support_dynamic": 39.52000045776367,
     "resistance": 56.93000030517578,
@@ -3384,11 +3374,12 @@
       7,
       9,
       7,
+      9,
       9
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
-    "support_primary": 165.5,
+    "last_updated": "2026-12-24",
+    "support_primary": 167.25,
     "support_dynamic": 222.0500030517578,
     "resistance": 278.3699951171875,
     "promote_streak": 0,
@@ -3409,10 +3400,11 @@
       8,
       8,
       11,
+      11,
       11
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 225.42999267578125,
     "support_dynamic": 225.42999267578125,
     "resistance": 269.375,
@@ -3428,16 +3420,17 @@
   "NRG": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       7,
       9,
       11,
-      11
+      11,
+      10
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 79.6500015258789,
     "support_dynamic": 86.75,
     "resistance": 105.91000366210938,
@@ -3451,7 +3444,7 @@
     "phase_back_count": 0
   },
   "MTSI": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 9.0,
     "raw_score": 9,
@@ -3459,10 +3452,11 @@
       8,
       9,
       9,
+      9,
       9
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 181.8800048828125,
     "support_dynamic": 209.86000061035156,
     "resistance": 252.0399932861328,
@@ -3473,21 +3467,22 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "DOCN": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       7,
       8,
       5,
-      6
+      6,
+      7
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 65.31999969482422,
     "support_dynamic": 72.4000015258789,
     "resistance": 88.0,
@@ -3509,10 +3504,11 @@
       7,
       8,
       6,
+      5,
       5
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 27.610000610351562,
     "support_dynamic": 31.309999465942383,
     "resistance": 42.720001220703125,
@@ -3534,10 +3530,11 @@
       7,
       7,
       8,
+      7,
       7
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 768.1892469206953,
     "support_dynamic": 770.0900268554688,
     "resistance": 859.2000122070312,
@@ -3551,18 +3548,19 @@
     "phase_back_count": 0
   },
   "MUU": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       9,
       9,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 7.388841702077621,
     "support_dynamic": 10.362681940238966,
     "resistance": 14.748783179611701,
@@ -3573,7 +3571,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "MVLL": {
     "phase": "D",
@@ -3584,10 +3582,11 @@
       9,
       9,
       9,
+      7,
       7
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 5.454999923706055,
     "support_dynamic": 7.480000019073486,
     "resistance": 10.75,
@@ -3601,19 +3600,20 @@
     "phase_back_count": 0
   },
   "GOOGL": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 4.5,
-    "raw_score": 4,
+    "decay_score": 5.0,
+    "raw_score": 5,
     "raw_history": [
       7,
       6,
-      4
+      4,
+      5
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 259.0,
-    "support_dynamic": 262.52749410575154,
+    "support_dynamic": 259.0,
     "resistance": 301.4474506002234,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -3630,17 +3630,18 @@
     "phase_back_count": 0
   },
   "META": {
-    "phase": "B",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       6,
-      7
+      7,
+      8
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 523.6761265792984,
     "support_dynamic": 558.2532368873949,
     "resistance": 647.9546940105763,
@@ -3661,10 +3662,11 @@
     "raw_history": [
       7,
       7,
+      8,
       8
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 370.3999938964844,
     "support_dynamic": 402.69000244140625,
     "resistance": 492.7699890136719,
@@ -3680,15 +3682,16 @@
   "AMAT": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       10,
       8,
-      8
+      8,
+      6
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 289.4700012207031,
     "support_dynamic": 289.95001220703125,
     "resistance": 350.1199951171875,
@@ -3702,19 +3705,20 @@
     "phase_back_count": 0
   },
   "AI": {
-    "phase": "UNKNOWN",
+    "phase": "C",
     "tier": "watch",
     "decay_score": 6.0,
     "raw_score": 6,
     "raw_history": [
       7,
       7,
+      6,
       6
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 4.34499979019165,
-    "support_dynamic": 9.024999618530273,
+    "support_dynamic": 4.34499979019165,
     "resistance": 11.100000381469727,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -3726,18 +3730,19 @@
     "phase_back_count": 0
   },
   "NTSK": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 9.0,
     "raw_score": 9,
     "raw_history": [
       10,
       10,
+      9,
       9
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
-    "support_primary": 8.869999885559082,
+    "last_updated": "2026-12-24",
+    "support_primary": 9.345000267028809,
     "support_dynamic": 32.08300018310547,
     "resistance": 37.70000076293945,
     "promote_streak": 0,
@@ -3747,20 +3752,21 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "RGTI": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       8,
       6,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 6.869999885559082,
     "support_dynamic": 9.835000038146973,
     "resistance": 12.350000381469727,
@@ -3771,20 +3777,21 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "CBRS": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       7,
       9,
-      9
+      9,
+      7
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 77.83999633789062,
     "support_dynamic": 94.0999984741211,
     "resistance": 131.3000030517578,
@@ -3795,20 +3802,21 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "GLW": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 5.1,
-    "raw_score": 5,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       5,
-      5
+      5,
+      7
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 92.77999877929688,
     "support_dynamic": 98.55999755859375,
     "resistance": 122.19999694824219,
@@ -3822,17 +3830,18 @@
     "phase_back_count": 0
   },
   "RDDT": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       7,
       7,
-      7
+      7,
+      9
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 84.59500122070312,
     "support_dynamic": 88.44999694824219,
     "resistance": 101.7300033569336,
@@ -3843,20 +3852,21 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "SKHY": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       8,
       8,
-      7
+      7,
+      9
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 101.91000366210938,
     "support_dynamic": 116.0199966430664,
     "resistance": 142.17999267578125,
@@ -3876,10 +3886,11 @@
     "raw_score": 7,
     "raw_history": [
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-22",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 49.15999984741211,
     "support_dynamic": 51.279998779296875,
     "resistance": 63.91999816894531,
@@ -3894,19 +3905,20 @@
   },
   "OKTA": {
     "phase": "D",
-    "tier": "watch",
+    "tier": "confirmed",
     "decay_score": 12.0,
     "raw_score": 12,
     "raw_history": [
       9,
+      12,
       12
     ],
     "entered_date": "2026-12-22",
-    "last_updated": "2026-12-23",
-    "support_primary": 114.09100341796875,
+    "last_updated": "2026-12-24",
+    "support_primary": 116.80000305175781,
     "support_dynamic": 191.36300659179688,
     "resistance": 244.99000549316406,
-    "promote_streak": 1,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
@@ -3916,18 +3928,19 @@
     "phase_back_count": 0
   },
   "ASTS": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 5.95,
+    "raw_score": 4,
     "raw_history": [
       7,
-      7
+      7,
+      4
     ],
     "entered_date": "2026-12-22",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 21.742000579833984,
-    "support_dynamic": 22.5,
+    "support_dynamic": 21.742000579833984,
     "resistance": 31.354999542236328,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -3950,12 +3963,13 @@
     "raw_score": 6,
     "raw_history": [
       7,
+      6,
       6
     ],
     "entered_date": "2026-12-22",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 104.50295288085937,
-    "support_dynamic": 110.44999694824219,
+    "support_dynamic": 106.87999725341797,
     "resistance": 126.66999816894531,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -3964,21 +3978,67 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 0
+    "phase_back_count": 1
   },
   "DXCM": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 13.0,
-    "raw_score": 13,
+    "decay_score": 14.0,
+    "raw_score": 14,
     "raw_history": [
-      13
+      13,
+      14
     ],
     "entered_date": "2026-12-23",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "support_primary": 67.30000305175781,
-    "support_dynamic": 70.04000091552734,
+    "support_dynamic": 74.93000030517578,
     "resistance": 86.19000244140625,
+    "promote_streak": 1,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": [],
+    "phase_back_count": 0
+  },
+  "PYPL": {
+    "phase": "C",
+    "tier": "watch",
+    "decay_score": 9.0,
+    "raw_score": 9,
+    "raw_history": [
+      8,
+      9
+    ],
+    "entered_date": "2026-12-23",
+    "last_updated": "2026-12-24",
+    "support_primary": 41.47699520225015,
+    "support_dynamic": 52.36000061035156,
+    "resistance": 60.498692819343304,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": [],
+    "phase_back_count": 1
+  },
+  "SNOW": {
+    "phase": "D",
+    "tier": "watch",
+    "decay_score": 8.0,
+    "raw_score": 8,
+    "raw_history": [
+      8
+    ],
+    "entered_date": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "support_primary": 217.47999572753906,
+    "support_dynamic": 262.3599853515625,
+    "resistance": 310.239990234375,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -3987,19 +4047,103 @@
     "removed_reason": null,
     "pending_triggers": []
   },
-  "PYPL": {
-    "phase": "C",
+  "VEEV": {
+    "phase": "D",
     "tier": "watch",
     "decay_score": 8.0,
     "raw_score": 8,
     "raw_history": [
       8
     ],
-    "entered_date": "2026-12-23",
-    "last_updated": "2026-12-23",
-    "support_primary": 41.447142938054114,
-    "support_dynamic": 52.9718901295212,
-    "resistance": 60.498692819343304,
+    "entered_date": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "support_primary": 157.8800048828125,
+    "support_dynamic": 257.6400146484375,
+    "resistance": 286.5,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": []
+  },
+  "UBER": {
+    "phase": "UNKNOWN",
+    "tier": "watch",
+    "decay_score": 7.0,
+    "raw_score": 7,
+    "raw_history": [
+      7
+    ],
+    "entered_date": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "support_primary": 56.130001068115234,
+    "support_dynamic": 56.130001068115234,
+    "resistance": 72.5,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": []
+  },
+  "BRK-B": {
+    "phase": "D",
+    "tier": "watch",
+    "decay_score": 7.0,
+    "raw_score": 7,
+    "raw_history": [
+      7
+    ],
+    "entered_date": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "support_primary": 486.05999755859375,
+    "support_dynamic": 549.5900268554688,
+    "resistance": 587.8699951171875,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": []
+  },
+  "KSTR": {
+    "phase": "D",
+    "tier": "watch",
+    "decay_score": 7.0,
+    "raw_score": 7,
+    "raw_history": [
+      7
+    ],
+    "entered_date": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "support_primary": 16.344999313354492,
+    "support_dynamic": 18.65999984741211,
+    "resistance": 19.959999084472656,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": []
+  },
+  "TQQQ": {
+    "phase": "D",
+    "tier": "watch",
+    "decay_score": 7.0,
+    "raw_score": 7,
+    "raw_history": [
+      7
+    ],
+    "entered_date": "2026-12-24",
+    "last_updated": "2026-12-24",
+    "support_primary": 39.59000015258789,
+    "support_dynamic": 42.88999938964844,
+    "resistance": 54.43000030517578,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
