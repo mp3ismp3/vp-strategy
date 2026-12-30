@@ -2,10 +2,9 @@
   "WEN": {
     "phase": "UNKNOWN",
     "tier": "confirmed",
-    "decay_score": 14.0,
-    "raw_score": 14,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
-      14,
       14,
       14,
       14,
@@ -34,10 +33,11 @@
       13,
       13,
       13,
-      14
+      14,
+      13
     ],
     "entered_date": "2026-10-14",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 5.894706062047952,
     "support_dynamic": 5.954248129877807,
     "resistance": 9.890000343322754,
@@ -60,12 +60,11 @@
     "phase_back_count": 0
   },
   "DIS": {
-    "phase": "B",
+    "phase": "D",
     "tier": "confirmed",
-    "decay_score": 15.0,
-    "raw_score": 15,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
-      13,
       9,
       10,
       10,
@@ -94,10 +93,11 @@
       15,
       14,
       15,
-      15
+      15,
+      13
     ],
     "entered_date": "2026-11-03",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 91.77700459094854,
     "support_dynamic": 123.58999633789062,
     "resistance": 133.35399878738974,
@@ -124,10 +124,10 @@
     "phase_back_count": 0
   },
   "TSLA": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
-    "decay_score": 9.35,
-    "raw_score": 8,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       9,
       9,
@@ -148,13 +148,14 @@
       10,
       11,
       11,
-      8
+      8,
+      11
     ],
     "entered_date": "2026-12-01",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 297.3800048828125,
     "support_dynamic": 343.6000061035156,
-    "resistance": 430.5,
+    "resistance": 406.20001220703125,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -165,7 +166,7 @@
     "phase_back_count": 0
   },
   "NET": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
     "decay_score": 14.0,
     "raw_score": 14,
@@ -189,10 +190,11 @@
       11,
       11,
       12,
+      14,
       14
     ],
     "entered_date": "2026-12-01",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 233.6199951171875,
     "support_dynamic": 303.6400146484375,
     "resistance": 389.0,
@@ -213,8 +215,8 @@
   "FTNT": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       6,
@@ -235,14 +237,15 @@
       11,
       12,
       11,
-      12
+      12,
+      11
     ],
     "entered_date": "2026-12-01",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 118.62000274658203,
     "support_dynamic": 165.5,
     "resistance": 186.3699951171875,
-    "promote_streak": 1,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
@@ -254,8 +257,8 @@
   "ESTC": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       8,
       6,
@@ -275,13 +278,14 @@
       7,
       7,
       8,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 56.0099983215332,
     "support_dynamic": 74.37999725341797,
-    "resistance": 85.94999694824219,
+    "resistance": 81.43000030517578,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -292,10 +296,10 @@
     "phase_back_count": 0
   },
   "HUBS": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.1,
+    "raw_score": 5,
     "raw_history": [
       8,
       8,
@@ -315,10 +319,11 @@
       5,
       5,
       5,
-      6
+      6,
+      5
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 156.25999450683594,
     "support_dynamic": 190.9499969482422,
     "resistance": 216.63499450683594,
@@ -337,8 +342,8 @@
     "phase_back_count": 0
   },
   "TLN": {
-    "phase": "UNKNOWN",
-    "tier": "watch",
+    "phase": "D",
+    "tier": "confirmed",
     "decay_score": 12.0,
     "raw_score": 12,
     "raw_history": [
@@ -360,14 +365,15 @@
       10,
       10,
       10,
+      12,
       12
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 279.7699890136719,
     "support_dynamic": 352.6499938964844,
     "resistance": 400.7149963378906,
-    "promote_streak": 1,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
@@ -400,13 +406,14 @@
       9,
       9,
       6,
+      8,
       8
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 671.7899780273438,
     "support_dynamic": 681.7999877929688,
-    "resistance": 869.9299926757812,
+    "resistance": 834.3499755859375,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -440,10 +447,11 @@
       13,
       13,
       14,
+      13,
       13
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 89.98999786376953,
     "support_dynamic": 89.98999786376953,
     "resistance": 103.18000030517578,
@@ -459,8 +467,8 @@
   "ISRG": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       7,
       6,
@@ -480,10 +488,11 @@
       7,
       11,
       11,
-      11
+      11,
+      10
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 328.57000732421875,
     "support_dynamic": 394.4700012207031,
     "resistance": 485.8500061035156,
@@ -504,8 +513,8 @@
   "STXX": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       6,
@@ -525,10 +534,11 @@
       8,
       6,
       6,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-02",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 8.350000381469727,
     "support_dynamic": 10.630000114440918,
     "resistance": 16.989999771118164,
@@ -547,26 +557,14 @@
       }
     ],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 15.47,
-        "stop": 14.23,
-        "target": 20.17,
-        "rr": 3.8,
-        "trailing_stop": 13.75,
-        "reason": "回踩量縮 (0.4x)，守住 $10.63",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "PANW": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
       8,
       8,
@@ -585,14 +583,15 @@
       10,
       11,
       11,
-      11
+      11,
+      13
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 301.2799987792969,
     "support_dynamic": 420.489990234375,
     "resistance": 481.239990234375,
-    "promote_streak": 0,
+    "promote_streak": 1,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
@@ -604,8 +603,8 @@
   "ZS": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       8,
       8,
@@ -624,11 +623,12 @@
       7,
       7,
       9,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-29",
-    "support_primary": 133.5,
+    "last_updated": "2026-12-30",
+    "support_primary": 134.5,
     "support_dynamic": 247.7100067138672,
     "resistance": 309.5799865722656,
     "promote_streak": 0,
@@ -643,8 +643,8 @@
   "WDAY": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 5.1,
-    "raw_score": 5,
+    "decay_score": 4.33,
+    "raw_score": 4,
     "raw_history": [
       8,
       6,
@@ -663,10 +663,11 @@
       6,
       5,
       6,
-      5
+      5,
+      4
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 119.5,
     "support_dynamic": 155.6699981689453,
     "resistance": 185.97999572753906,
@@ -682,8 +683,8 @@
   "CIEN": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       9,
       7,
@@ -702,39 +703,28 @@
       6,
       6,
       6,
-      8
+      8,
+      6
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 216.8699951171875,
     "support_dynamic": 227.39999389648438,
-    "resistance": 303.25,
+    "resistance": 301.44000244140625,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 266.31,
-        "stop": 245.01,
-        "target": 341.18,
-        "rr": 3.5,
-        "trailing_stop": 245.09,
-        "reason": "回踩量縮 (0.5x)，守住 $227.40",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "HIMS": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.1,
+    "raw_score": 5,
     "raw_history": [
       7,
       6,
@@ -753,10 +743,11 @@
       6,
       6,
       6,
-      6
+      6,
+      5
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 11.619999885559082,
     "support_dynamic": 11.619999885559082,
     "resistance": 30.1299991607666,
@@ -792,13 +783,14 @@
       8,
       9,
       8,
+      9,
       9
     ],
     "entered_date": "2026-12-03",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 42.119998931884766,
     "support_dynamic": 50.52000045776367,
-    "resistance": 61.439998626708984,
+    "resistance": 65.16999816894531,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -830,13 +822,14 @@
       7,
       6,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 118.25,
     "support_dynamic": 118.25,
-    "resistance": 171.22632532588216,
+    "resistance": 145.92999267578125,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -852,10 +845,10 @@
     "phase_back_count": 0
   },
   "S": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       9,
       10,
@@ -873,11 +866,12 @@
       9,
       9,
       10,
-      11
+      11,
+      10
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-29",
-    "support_primary": 16.030000686645508,
+    "last_updated": "2026-12-30",
+    "support_primary": 16.420000076293945,
     "support_dynamic": 29.69499969482422,
     "resistance": 34.189998626708984,
     "promote_streak": 0,
@@ -892,8 +886,8 @@
   "CAT": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       7,
@@ -911,10 +905,11 @@
       7,
       5,
       6,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 508.1099853515625,
     "support_dynamic": 528.0,
     "resistance": 604.6699829101562,
@@ -924,26 +919,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 586.31,
-        "stop": 539.41,
-        "target": 643.0,
-        "rr": 1.2,
-        "trailing_stop": 565.58,
-        "reason": "回踩量縮 (0.6x)，守住 $528.00",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "HD": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.8,
-    "raw_score": 6,
+    "decay_score": 5.78,
+    "raw_score": 5,
     "raw_history": [
       7,
       7,
@@ -961,10 +944,11 @@
       7,
       6,
       8,
-      6
+      6,
+      5
     ],
     "entered_date": "2026-12-05",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 275.3377606559402,
     "support_dynamic": 323.2300109863281,
     "resistance": 363.3599853515625,
@@ -998,10 +982,11 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-08",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 117.80000305175781,
     "support_dynamic": 138.97000122070312,
     "resistance": 176.9199981689453,
@@ -1011,26 +996,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 161.91,
-        "stop": 148.96,
-        "target": 195.89,
-        "rr": 2.6,
-        "trailing_stop": 150.43,
-        "reason": "回踩量縮 (0.4x)，守住 $138.97",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "KO": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       9,
@@ -1047,10 +1020,11 @@
       7,
       8,
       9,
-      9
+      9,
+      7
     ],
     "entered_date": "2026-12-08",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 79.90666196961828,
     "support_dynamic": 91.69000244140625,
     "resistance": 97.19000244140625,
@@ -1061,7 +1035,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 0
+    "phase_back_count": 1
   },
   "TXN": {
     "phase": "D",
@@ -1084,10 +1058,11 @@
       8,
       7,
       7,
+      8,
       8
     ],
     "entered_date": "2026-12-08",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 244.80999755859375,
     "support_dynamic": 258.7300109863281,
     "resistance": 300.3399963378906,
@@ -1103,8 +1078,8 @@
   "PLTR": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       8,
@@ -1120,10 +1095,11 @@
       7,
       8,
       8,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 114.56999969482422,
     "support_dynamic": 173.11000061035156,
     "resistance": 210.97000122070312,
@@ -1139,8 +1115,8 @@
   "INTU": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 5.0,
-    "raw_score": 5,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       9,
       7,
@@ -1156,11 +1132,12 @@
       7,
       7,
       5,
-      5
+      5,
+      7
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-29",
-    "support_primary": 256.76960429827545,
+    "last_updated": "2026-12-30",
+    "support_primary": 256.7695740016884,
     "support_dynamic": 264.4599914550781,
     "resistance": 290.7200012207031,
     "promote_streak": 0,
@@ -1173,7 +1150,7 @@
     "phase_back_count": 0
   },
   "ANET": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
     "decay_score": 14.0,
     "raw_score": 14,
@@ -1192,10 +1169,11 @@
       14,
       13,
       13,
+      14,
       14
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 154.50999450683594,
     "support_dynamic": 184.58999633789062,
     "resistance": 204.66000366210938,
@@ -1228,10 +1206,11 @@
       8,
       8,
       8,
+      10,
       10
     ],
     "entered_date": "2026-12-09",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 244.64010207877496,
     "support_dynamic": 288.9100036621094,
     "resistance": 383.54998779296875,
@@ -1250,10 +1229,10 @@
     "phase_back_count": 0
   },
   "AAPL": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       6,
@@ -1268,11 +1247,12 @@
       5,
       6,
       7,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
-    "support_primary": 279.39658636783633,
+    "last_updated": "2026-12-30",
+    "support_primary": 280.2452021564439,
     "support_dynamic": 323.20001220703125,
     "resistance": 354.70001220703125,
     "promote_streak": 0,
@@ -1285,7 +1265,7 @@
     "phase_back_count": 0
   },
   "QCOM": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
     "decay_score": 9.0,
     "raw_score": 9,
@@ -1303,11 +1283,12 @@
       4,
       6,
       8,
+      9,
       9
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
-    "support_primary": 141.33173430755048,
+    "last_updated": "2026-12-30",
+    "support_primary": 141.33171992259136,
     "support_dynamic": 145.82000732421875,
     "resistance": 170.6300048828125,
     "promote_streak": 0,
@@ -1322,8 +1303,8 @@
   "MDB": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       11,
       10,
@@ -1338,14 +1319,15 @@
       11,
       12,
       11,
-      12
+      12,
+      11
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 250.8300018310547,
     "support_dynamic": 250.8300018310547,
     "resistance": 277.2099914550781,
-    "promote_streak": 1,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
@@ -1358,7 +1340,7 @@
     "phase": "D",
     "tier": "watch",
     "decay_score": 6.0,
-    "raw_score": 5,
+    "raw_score": 6,
     "raw_history": [
       7,
       6,
@@ -1373,10 +1355,11 @@
       8,
       7,
       8,
-      5
+      5,
+      6
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 265.0,
     "support_dynamic": 295.010009765625,
     "resistance": 387.489990234375,
@@ -1390,10 +1373,10 @@
     "phase_back_count": 0
   },
   "HPE": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       8,
       8,
@@ -1408,15 +1391,16 @@
       11,
       11,
       13,
-      12
+      12,
+      10
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 36.906537785735495,
     "support_dynamic": 41.08000183105469,
     "resistance": 48.554416353249316,
     "promote_streak": 0,
-    "demote_streak": 0,
+    "demote_streak": 1,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
@@ -1443,13 +1427,14 @@
       9,
       7,
       6,
+      8,
       8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 160.02999877929688,
     "support_dynamic": 166.16000366210938,
-    "resistance": 211.97500610351562,
+    "resistance": 198.77999877929688,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -1462,8 +1447,8 @@
   "VST": {
     "phase": "E",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 12.0,
+    "raw_score": 12,
     "raw_history": [
       8,
       6,
@@ -1478,27 +1463,28 @@
       9,
       8,
       8,
-      10
+      10,
+      12
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 110.71796935325865,
     "support_dynamic": 123.04880494538529,
     "resistance": 138.08044956276805,
-    "promote_streak": 0,
+    "promote_streak": 1,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 0
+    "phase_back_count": 1
   },
   "XYZ": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -1513,10 +1499,11 @@
       8,
       7,
       10,
-      10
+      10,
+      8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 69.41999816894531,
     "support_dynamic": 71.91999816894531,
     "resistance": 82.2300033569336,
@@ -1532,8 +1519,8 @@
   "SHOP": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       7,
@@ -1548,10 +1535,11 @@
       11,
       11,
       11,
-      10
+      10,
+      11
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 111.05500030517578,
     "support_dynamic": 122.83000183105469,
     "resistance": 184.5,
@@ -1567,8 +1555,8 @@
   "EWJ": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       7,
@@ -1583,39 +1571,28 @@
       8,
       9,
       11,
-      12
+      12,
+      11
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 82.94344676393102,
     "support_dynamic": 84.47000122070312,
     "resistance": 91.53858041523569,
-    "promote_streak": 1,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 89.5,
-        "stop": 83.86,
-        "target": 95.07,
-        "rr": 1.0,
-        "trailing_stop": 88.03,
-        "reason": "回踩量縮 (0.5x)，守住 $84.47",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "FLNC": {
-    "phase": "A",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       8,
       7,
@@ -1630,13 +1607,14 @@
       9,
       9,
       10,
-      9
+      9,
+      10
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 3.4100000858306885,
     "support_dynamic": 4.809999942779541,
-    "resistance": 5.96999979019165,
+    "resistance": 6.809999942779541,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -1670,10 +1648,11 @@
       4,
       4,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 67.21782636540904,
     "support_dynamic": 73.43197962975162,
     "resistance": 83.47557312498554,
@@ -1683,19 +1662,7 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 76.66,
-        "stop": 72.2,
-        "target": 88.5,
-        "rr": 2.7,
-        "trailing_stop": 73.7,
-        "reason": "回踩量縮 (0.7x)，守住 $73.43",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "INTW": {
@@ -1717,13 +1684,14 @@
       9,
       8,
       8,
+      9,
       9
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 3.8239998817443848,
     "support_dynamic": 4.065000057220459,
-    "resistance": 6.460000038146973,
+    "resistance": 5.360000133514404,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -1752,10 +1720,11 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 4.400000095367432,
     "support_dynamic": 5.559999942779541,
     "resistance": 8.960000038146973,
@@ -1771,8 +1740,8 @@
   "LYTE": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 5.25,
-    "raw_score": 3,
+    "decay_score": 5.0,
+    "raw_score": 5,
     "raw_history": [
       7,
       6,
@@ -1787,10 +1756,11 @@
       8,
       8,
       7,
-      3
+      3,
+      5
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 11.970000267028809,
     "support_dynamic": 13.949999809265137,
     "resistance": 17.299999237060547,
@@ -1800,26 +1770,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 14.75,
-        "stop": 13.57,
-        "target": 18.97,
-        "rr": 3.6,
-        "trailing_stop": 13.8,
-        "reason": "回踩量縮 (0.7x)，守住 $13.95",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "TZA": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -1834,10 +1792,11 @@
       8,
       8,
       8,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 35.94113246699077,
     "support_dynamic": 46.029998779296875,
     "resistance": 58.470001220703125,
@@ -1869,32 +1828,21 @@
       5,
       5,
       5,
+      5,
       5
     ],
     "entered_date": "2026-12-10",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 32.90999984741211,
     "support_dynamic": 35.7599983215332,
-    "resistance": 39.310001373291016,
+    "resistance": 39.09000015258789,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 37.95,
-        "stop": 35.18,
-        "target": 41.09,
-        "rr": 1.1,
-        "trailing_stop": 36.56,
-        "reason": "回踩量縮 (0.7x)，守住 $35.76",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "ASML": {
@@ -1915,10 +1863,11 @@
       7,
       7,
       7,
+      8,
       8
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 1235.0999755859375,
     "support_dynamic": 1245.8699951171875,
     "resistance": 1441.1300048828125,
@@ -1934,8 +1883,8 @@
   "PWR": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       9,
       9,
@@ -1949,10 +1898,11 @@
       10,
       9,
       9,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 502.0400085449219,
     "support_dynamic": 578.969970703125,
     "resistance": 701.3300170898438,
@@ -1968,8 +1918,8 @@
   "ALAB": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -1983,10 +1933,11 @@
       6,
       6,
       6,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 167.13999938964844,
     "support_dynamic": 174.36000061035156,
     "resistance": 244.0,
@@ -1996,23 +1947,11 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 208.85,
-        "stop": 192.14,
-        "target": 278.82,
-        "rr": 4.2,
-        "trailing_stop": 189.06,
-        "reason": "回踩量縮 (0.5x)，守住 $174.36",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "APP": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
     "decay_score": 14.0,
     "raw_score": 14,
@@ -2029,10 +1968,11 @@
       13,
       14,
       14,
+      14,
       14
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 225.19000244140625,
     "support_dynamic": 378.0,
     "resistance": 438.2099914550781,
@@ -2046,7 +1986,7 @@
     "phase_back_count": 0
   },
   "EBAY": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
     "decay_score": 6.0,
     "raw_score": 6,
@@ -2063,12 +2003,13 @@
       4,
       4,
       4,
+      6,
       6
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 96.0,
-    "support_dynamic": 115.42584297670047,
+    "support_dynamic": 96.0,
     "resistance": 127.37125388600914,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -2080,10 +2021,10 @@
     "phase_back_count": 0
   },
   "NFLX": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
       7,
       10,
@@ -2097,14 +2038,15 @@
       10,
       10,
       11,
-      10
+      10,
+      13
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 56.560001373291016,
     "support_dynamic": 57.95000076293945,
     "resistance": 62.709999084472656,
-    "promote_streak": 0,
+    "promote_streak": 1,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
@@ -2114,10 +2056,10 @@
     "phase_back_count": 0
   },
   "SHAZ": {
-    "phase": "E",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       8,
       7,
@@ -2131,10 +2073,11 @@
       7,
       8,
       10,
-      10
+      10,
+      9
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 14.609999656677246,
     "support_dynamic": 14.609999656677246,
     "resistance": 34.279998779296875,
@@ -2145,13 +2088,13 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "SNXX": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -2165,10 +2108,11 @@
       9,
       9,
       9,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 9.4399995803833,
     "support_dynamic": 13.425000190734863,
     "resistance": 18.982999801635742,
@@ -2182,7 +2126,7 @@
     "phase_back_count": 0
   },
   "SPCX": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 11.0,
     "raw_score": 11,
@@ -2199,10 +2143,11 @@
       10,
       10,
       11,
+      11,
       11
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 104.83000183105469,
     "support_dynamic": 126.87999725341797,
     "resistance": 147.60000610351562,
@@ -2213,10 +2158,10 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "SQQQ": {
-    "phase": "C",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 6.0,
     "raw_score": 6,
@@ -2233,10 +2178,11 @@
       6,
       6,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-11",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 30.870516318073715,
     "support_dynamic": 40.0864741956751,
     "resistance": 49.813342766438836,
@@ -2250,10 +2196,10 @@
     "phase_back_count": 0
   },
   "AMZN": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
-    "decay_score": 13.0,
-    "raw_score": 13,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       4,
@@ -2266,15 +2212,16 @@
       11,
       11,
       12,
-      13
+      13,
+      11
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 229.36000061035156,
     "support_dynamic": 245.55999755859375,
     "resistance": 267.0,
     "promote_streak": 0,
-    "demote_streak": 0,
+    "demote_streak": 1,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
@@ -2299,10 +2246,11 @@
       7,
       8,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 171.25673494340157,
     "support_dynamic": 171.25673494340157,
     "resistance": 200.22999572753906,
@@ -2337,13 +2285,14 @@
       8,
       8,
       8,
+      7,
       7
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 301.42999267578125,
     "support_dynamic": 305.5,
-    "resistance": 362.95001220703125,
+    "resistance": 339.3500061035156,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -2356,8 +2305,8 @@
   "SERV": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -2370,13 +2319,14 @@
       4,
       4,
       6,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 1.7000000476837158,
     "support_dynamic": 1.7000000476837158,
-    "resistance": 2.809999942779541,
+    "resistance": 2.4749999046325684,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -2412,18 +2362,24 @@
       8,
       9,
       9,
+      10,
       10
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 20.280000686645508,
     "support_dynamic": 27.850000381469727,
-    "resistance": 36.220001220703125,
+    "resistance": 38.189998626708984,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
-    "triggers_fired": [],
+    "triggers_fired": [
+      {
+        "type": "SOS_BREAKOUT",
+        "date": "2026-12-30"
+      }
+    ],
     "removed_reason": null,
     "pending_triggers": [],
     "phase_back_count": 0
@@ -2445,39 +2401,28 @@
       6,
       4,
       4,
+      4,
       4
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 3.200000047683716,
     "support_dynamic": 3.6500000953674316,
-    "resistance": 4.96999979019165,
+    "resistance": 4.380000114440918,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 3.75,
-        "stop": 3.52,
-        "target": 5.63,
-        "rr": 8.3,
-        "trailing_stop": 3.45,
-        "reason": "回踩量縮 (0.7x)，守住 $3.65",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "FLEX": {
     "phase": "E",
-    "tier": "watch",
-    "decay_score": 13.0,
-    "raw_score": 13,
+    "tier": "confirmed",
+    "decay_score": 12.0,
+    "raw_score": 12,
     "raw_history": [
       8,
       9,
@@ -2490,14 +2435,15 @@
       8,
       9,
       11,
-      13
+      13,
+      12
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 60.93000030517578,
     "support_dynamic": 66.45999908447266,
-    "resistance": 83.61000061035156,
-    "promote_streak": 1,
+    "resistance": 90.22000122070312,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
@@ -2513,7 +2459,7 @@
     ],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 0
+    "phase_back_count": 1
   },
   "HOOD": {
     "phase": "D",
@@ -2532,10 +2478,11 @@
       9,
       10,
       10,
+      9,
       9
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 61.2599983215332,
     "support_dynamic": 62.900001525878906,
     "resistance": 75.30000305175781,
@@ -2549,7 +2496,7 @@
     "phase_back_count": 0
   },
   "RIVN": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 7.0,
     "raw_score": 7,
@@ -2565,13 +2512,14 @@
       7,
       7,
       9,
+      7,
       7
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 10.284000396728516,
     "support_dynamic": 10.789999961853027,
-    "resistance": 12.819999694824219,
+    "resistance": 13.954999923706055,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -2579,7 +2527,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "SNDK": {
     "phase": "D",
@@ -2598,10 +2546,11 @@
       8,
       8,
       8,
+      7,
       7
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 67.0199966430664,
     "support_dynamic": 82.11000061035156,
     "resistance": 98.44000244140625,
@@ -2615,9 +2564,9 @@
     "phase_back_count": 0
   },
   "V": {
-    "phase": "B",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.2,
+    "decay_score": 10.0,
     "raw_score": 10,
     "raw_history": [
       7,
@@ -2631,11 +2580,12 @@
       11,
       11,
       12,
+      10,
       10
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
-    "support_primary": 337.0189095189648,
+    "last_updated": "2026-12-30",
+    "support_primary": 337.8258967247152,
     "support_dynamic": 412.55999755859375,
     "resistance": 441.489990234375,
     "promote_streak": 0,
@@ -2669,10 +2619,11 @@
       9,
       9,
       9,
+      9,
       9
     ],
     "entered_date": "2026-12-12",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 139.8699951171875,
     "support_dynamic": 153.60000610351562,
     "resistance": 161.86000061035156,
@@ -2686,7 +2637,7 @@
     "phase_back_count": 0
   },
   "ARM": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 9.0,
     "raw_score": 9,
@@ -2701,13 +2652,14 @@
       8,
       6,
       6,
+      9,
       9
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 143.5500030517578,
     "support_dynamic": 148.69000244140625,
-    "resistance": 185.8699951171875,
+    "resistance": 199.69000244140625,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -2733,10 +2685,11 @@
       7,
       6,
       6,
+      7,
       7
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 430.2430114746094,
     "support_dynamic": 524.030029296875,
     "resistance": 705.2999877929688,
@@ -2746,19 +2699,7 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 633.54,
-        "stop": 582.86,
-        "target": 795.93,
-        "rr": 3.2,
-        "trailing_stop": 587.76,
-        "reason": "回踩量縮 (0.5x)，守住 $524.03",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "BSP": {
@@ -2777,10 +2718,11 @@
       6,
       6,
       6,
+      7,
       7
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 30.110000610351562,
     "support_dynamic": 38.970001220703125,
     "resistance": 44.25,
@@ -2803,10 +2745,10 @@
     "phase_back_count": 0
   },
   "LLY": {
-    "phase": "D",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 5.95,
+    "raw_score": 5,
     "raw_history": [
       7,
       8,
@@ -2818,10 +2760,11 @@
       7,
       7,
       7,
-      7
+      7,
+      5
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 1106.220361239302,
     "support_dynamic": 1285.3499755859375,
     "resistance": 1451.260009765625,
@@ -2837,8 +2780,8 @@
   "SONY": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
@@ -2850,10 +2793,11 @@
       6,
       6,
       6,
-      7
+      7,
+      8
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 19.940000534057617,
     "support_dynamic": 24.549999237060547,
     "resistance": 28.649999618530273,
@@ -2882,18 +2826,24 @@
       8,
       8,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-15",
-    "last_updated": "2026-12-29",
-    "support_primary": 33.47373459945075,
+    "last_updated": "2026-12-30",
+    "support_primary": 33.73947556049773,
     "support_dynamic": 37.037883385090346,
     "resistance": 39.58231863721079,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
-    "triggers_fired": [],
+    "triggers_fired": [
+      {
+        "type": "SOS_BREAKOUT",
+        "date": "2026-12-30"
+      }
+    ],
     "removed_reason": null,
     "pending_triggers": [],
     "phase_back_count": 0
@@ -2901,8 +2851,8 @@
   "MU": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 5.0,
-    "raw_score": 5,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       7,
       8,
@@ -2913,10 +2863,11 @@
       7,
       7,
       6,
-      5
+      5,
+      7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 548.0218910290769,
     "support_dynamic": 653.7509982269542,
     "resistance": 876.8269921893939,
@@ -2926,26 +2877,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 746.26,
-        "stop": 686.56,
-        "target": 988.36,
-        "rr": 4.1,
-        "trailing_stop": 682.84,
-        "reason": "回踩量縮 (0.6x)，守住 $653.75",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "AVGO": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
-    "decay_score": 14.0,
-    "raw_score": 14,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
       9,
       10,
@@ -2956,10 +2895,11 @@
       11,
       12,
       13,
-      14
+      14,
+      13
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 277.48816381263833,
     "support_dynamic": 300.19626886653197,
     "resistance": 345.4228395401238,
@@ -2975,8 +2915,8 @@
   "SPY": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       7,
@@ -2987,39 +2927,28 @@
       8,
       9,
       11,
-      12
+      12,
+      11
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 684.518244960315,
     "support_dynamic": 685.5250066012517,
     "resistance": 738.9109510166609,
-    "promote_streak": 1,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 738.58,
-        "stop": 679.83,
-        "target": 765.6,
-        "rr": 0.5,
-        "trailing_stop": 724.91,
-        "reason": "回踩量縮 (0.7x)，守住 $685.53",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "BOT": {
-    "phase": "A",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       8,
@@ -3030,10 +2959,11 @@
       5,
       5,
       4,
-      6
+      6,
+      7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 16.31999969482422,
     "support_dynamic": 17.0,
     "resistance": 24.079999923706055,
@@ -3070,10 +3000,11 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 31.920000076293945,
     "support_dynamic": 38.369998931884766,
     "resistance": 44.400001525878906,
@@ -3083,26 +3014,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 39.97,
-        "stop": 37.3,
-        "target": 47.42,
-        "rr": 2.8,
-        "trailing_stop": 37.41,
-        "reason": "回踩量縮 (0.5x)，守住 $38.37",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "EWT": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       9,
       9,
@@ -3113,10 +3032,11 @@
       8,
       8,
       8,
-      8
+      8,
+      7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 67.32808887111592,
     "support_dynamic": 70.91999816894531,
     "resistance": 80.38999938964844,
@@ -3144,10 +3064,11 @@
       9,
       6,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 108.09168057446914,
     "support_dynamic": 118.4800033569336,
     "resistance": 137.8792643853975,
@@ -3157,19 +3078,7 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 124.96,
-        "stop": 116.48,
-        "target": 147.58,
-        "rr": 2.7,
-        "trailing_stop": 120.15,
-        "reason": "回踩量縮 (0.6x)，守住 $118.48",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "IREN": {
@@ -3187,13 +3096,14 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 11.069999694824219,
     "support_dynamic": 11.069999694824219,
-    "resistance": 17.170000076293945,
+    "resistance": 14.77400016784668,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -3204,10 +3114,10 @@
     "phase_back_count": 0
   },
   "NVO": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       7,
@@ -3218,12 +3128,13 @@
       4,
       4,
       4,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 36.849998474121094,
-    "support_dynamic": 37.75,
+    "support_dynamic": 38.130001068115234,
     "resistance": 42.16999816894531,
     "promote_streak": 0,
     "demote_streak": 0,
@@ -3249,10 +3160,11 @@
       11,
       11,
       11,
+      11,
       11
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 28.459999084472656,
     "support_dynamic": 32.060001373291016,
     "resistance": 55.2400016784668,
@@ -3266,10 +3178,10 @@
     "phase_back_count": 0
   },
   "TTWO": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       9,
       8,
@@ -3280,10 +3192,11 @@
       8,
       7,
       7,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 183.86000061035156,
     "support_dynamic": 197.5399932861328,
     "resistance": 244.80999755859375,
@@ -3299,7 +3212,7 @@
   "WMT": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 8.5,
+    "decay_score": 7.22,
     "raw_score": 7,
     "raw_history": [
       7,
@@ -3311,10 +3224,11 @@
       8,
       9,
       10,
+      7,
       7
     ],
     "entered_date": "2026-12-16",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 101.94671859133607,
     "support_dynamic": 118.27999877929688,
     "resistance": 132.92495698284353,
@@ -3328,7 +3242,7 @@
     "phase_back_count": 0
   },
   "TSM": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
     "decay_score": 4.0,
     "raw_score": 4,
@@ -3341,13 +3255,14 @@
       4,
       4,
       4,
+      4,
       4
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 317.29998779296875,
     "support_dynamic": 317.29998779296875,
-    "resistance": 380.6844459206099,
+    "resistance": 363.1400146484375,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -3358,7 +3273,7 @@
     "phase_back_count": 0
   },
   "ORCL": {
-    "phase": "A",
+    "phase": "UNKNOWN",
     "tier": "watch",
     "decay_score": 8.0,
     "raw_score": 8,
@@ -3371,13 +3286,14 @@
       9,
       7,
       8,
+      8,
       8
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 92.2699966430664,
     "support_dynamic": 92.2699966430664,
-    "resistance": 130.77000427246094,
+    "resistance": 126.0,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -3388,7 +3304,7 @@
     "phase_back_count": 0
   },
   "QQQ": {
-    "phase": "B",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 7.0,
     "raw_score": 7,
@@ -3401,10 +3317,11 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 606.681245748408,
     "support_dynamic": 625.2488661636685,
     "resistance": 674.2932449350174,
@@ -3420,8 +3337,8 @@
   "BE": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       8,
       8,
@@ -3431,10 +3348,11 @@
       8,
       8,
       8,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 136.8800048828125,
     "support_dynamic": 170.91000366210938,
     "resistance": 234.14999389648438,
@@ -3444,19 +3362,7 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 214.14,
-        "stop": 197.01,
-        "target": 265.77,
-        "rr": 3.0,
-        "trailing_stop": 198.9,
-        "reason": "回踩量縮 (0.6x)，守住 $170.91",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "NOK": {
@@ -3473,36 +3379,25 @@
       9,
       8,
       7,
+      8,
       8
     ],
     "entered_date": "2026-12-17",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 6.809999942779541,
     "support_dynamic": 7.400000095367432,
-    "resistance": 8.390000343322754,
+    "resistance": 8.430000305175781,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 8.23,
-        "stop": 7.57,
-        "target": 8.89,
-        "rr": 1.0,
-        "trailing_stop": 7.91,
-        "reason": "回踩量縮 (0.5x)，守住 $7.40",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "CRWV": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 6.0,
     "raw_score": 6,
@@ -3514,10 +3409,11 @@
       7,
       6,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 37.400001525878906,
     "support_dynamic": 39.52000045776367,
     "resistance": 56.93000030517578,
@@ -3543,10 +3439,11 @@
       9,
       10,
       11,
+      10,
       10
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 174.13999938964844,
     "support_dynamic": 222.0500030517578,
     "resistance": 262.8999938964844,
@@ -3556,23 +3453,11 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 259.28,
-        "stop": 238.54,
-        "target": 283.32,
-        "rr": 1.2,
-        "trailing_stop": 245.03,
-        "reason": "回踩量縮 (0.5x)，守住 $222.05",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "CEG": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
     "decay_score": 11.0,
     "raw_score": 11,
@@ -3584,10 +3469,11 @@
       11,
       11,
       11,
+      11,
       11
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 225.42999267578125,
     "support_dynamic": 225.42999267578125,
     "resistance": 269.375,
@@ -3603,7 +3489,7 @@
   "NRG": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 8.5,
+    "decay_score": 8.0,
     "raw_score": 8,
     "raw_history": [
       7,
@@ -3613,10 +3499,11 @@
       10,
       10,
       10,
+      8,
       8
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 79.6500015258789,
     "support_dynamic": 86.75,
     "resistance": 105.91000366210938,
@@ -3642,10 +3529,11 @@
       9,
       9,
       9,
+      9,
       9
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 181.8800048828125,
     "support_dynamic": 209.86000061035156,
     "resistance": 275.7699890136719,
@@ -3655,26 +3543,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 239.69,
-        "stop": 220.51,
-        "target": 308.72,
-        "rr": 3.6,
-        "trailing_stop": 221.76,
-        "reason": "回踩量縮 (0.7x)，守住 $209.86",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "DOCN": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       8,
@@ -3683,10 +3559,11 @@
       7,
       6,
       9,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 65.31999969482422,
     "support_dynamic": 72.4000015258789,
     "resistance": 88.0,
@@ -3696,19 +3573,7 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 81.65,
-        "stop": 75.12,
-        "target": 95.8,
-        "rr": 2.2,
-        "trailing_stop": 76.05,
-        "reason": "回踩量縮 (0.5x)，守住 $72.40",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "AXTI": {
@@ -3724,10 +3589,11 @@
       5,
       5,
       5,
+      5,
       5
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 27.610000610351562,
     "support_dynamic": 31.309999465942383,
     "resistance": 41.75,
@@ -3743,8 +3609,8 @@
   "GS": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.0,
+    "raw_score": 5,
     "raw_history": [
       7,
       7,
@@ -3753,10 +3619,11 @@
       7,
       6,
       7,
-      6
+      6,
+      5
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 768.1892469206953,
     "support_dynamic": 770.0900268554688,
     "resistance": 833.8400268554688,
@@ -3766,26 +3633,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 817.37,
-        "stop": 760.99,
-        "target": 865.72,
-        "rr": 0.9,
-        "trailing_stop": 795.54,
-        "reason": "回踩量縮 (0.4x)，守住 $770.09",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "MUU": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 5.0,
-    "raw_score": 5,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       9,
@@ -3794,10 +3649,11 @@
       6,
       6,
       6,
-      5
+      5,
+      6
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 7.388841702077621,
     "support_dynamic": 10.362681940238966,
     "resistance": 17.610000610351562,
@@ -3807,26 +3663,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 12.95,
-        "stop": 11.91,
-        "target": 21.23,
-        "rr": 8.0,
-        "trailing_stop": 10.68,
-        "reason": "回踩量縮 (0.5x)，守住 $10.36",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "MVLL": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       9,
       9,
@@ -3835,10 +3679,11 @@
       7,
       6,
       8,
-      9
+      9,
+      7
     ],
     "entered_date": "2026-12-18",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 5.454999923706055,
     "support_dynamic": 7.480000019073486,
     "resistance": 11.869999885559082,
@@ -3848,26 +3693,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 9.81,
-        "stop": 9.03,
-        "target": 14.06,
-        "rr": 5.5,
-        "trailing_stop": 8.44,
-        "reason": "回踩量縮 (0.5x)，守住 $7.48",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "GOOGL": {
-    "phase": "A",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 4.0,
-    "raw_score": 4,
+    "decay_score": 5.0,
+    "raw_score": 5,
     "raw_history": [
       7,
       6,
@@ -3875,13 +3708,14 @@
       5,
       5,
       4,
-      4
+      4,
+      5
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 259.0,
     "support_dynamic": 259.0,
-    "resistance": 301.4474506002234,
+    "resistance": 296.69000244140625,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -3899,8 +3733,8 @@
   "META": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
       7,
       6,
@@ -3908,10 +3742,11 @@
       8,
       7,
       7,
-      8
+      8,
+      9
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 523.6761265792984,
     "support_dynamic": 558.2532368873949,
     "resistance": 647.9546940105763,
@@ -3936,10 +3771,11 @@
       8,
       9,
       9,
+      7,
       7
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 370.3999938964844,
     "support_dynamic": 402.69000244140625,
     "resistance": 515.6400146484375,
@@ -3949,26 +3785,14 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 484.13,
-        "stop": 445.4,
-        "target": 572.12,
-        "rr": 2.3,
-        "trailing_stop": 449.66,
-        "reason": "回踩量縮 (0.5x)，守住 $402.69",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "AMAT": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       10,
       8,
@@ -3976,10 +3800,11 @@
       6,
       6,
       5,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 289.4700012207031,
     "support_dynamic": 289.95001220703125,
     "resistance": 328.55999755859375,
@@ -4004,13 +3829,14 @@
       6,
       6,
       7,
+      6,
       6
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 4.34499979019165,
     "support_dynamic": 4.34499979019165,
-    "resistance": 11.100000381469727,
+    "resistance": 5.09499979019165,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -4021,8 +3847,8 @@
     "phase_back_count": 0
   },
   "NTSK": {
-    "phase": "E",
-    "tier": "watch",
+    "phase": "D",
+    "tier": "confirmed",
     "decay_score": 13.0,
     "raw_score": 13,
     "raw_history": [
@@ -4032,21 +3858,22 @@
       9,
       11,
       11,
+      13,
       13
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 10.359999656677246,
     "support_dynamic": 32.08300018310547,
     "resistance": 40.75,
-    "promote_streak": 1,
+    "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "RGTI": {
     "phase": "D",
@@ -4060,18 +3887,24 @@
       6,
       6,
       6,
+      6,
       6
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 6.869999885559082,
     "support_dynamic": 9.835000038146973,
-    "resistance": 12.350000381469727,
+    "resistance": 13.680000305175781,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
-    "triggers_fired": [],
+    "triggers_fired": [
+      {
+        "type": "SOS_BREAKOUT",
+        "date": "2026-12-30"
+      }
+    ],
     "removed_reason": null,
     "pending_triggers": [],
     "phase_back_count": 0
@@ -4088,10 +3921,11 @@
       7,
       8,
       9,
+      9,
       9
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 77.83999633789062,
     "support_dynamic": 94.0999984741211,
     "resistance": 144.91000366210938,
@@ -4101,25 +3935,13 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 124.55,
-        "stop": 114.59,
-        "target": 170.32,
-        "rr": 4.6,
-        "trailing_stop": 112.44,
-        "reason": "回踩量縮 (0.5x)，守住 $94.10",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "GLW": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 5.25,
+    "decay_score": 5.0,
     "raw_score": 5,
     "raw_history": [
       8,
@@ -4128,36 +3950,25 @@
       7,
       6,
       7,
+      5,
       5
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 92.77999877929688,
     "support_dynamic": 98.55999755859375,
-    "resistance": 122.19999694824219,
+    "resistance": 112.25,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 107.07,
-        "stop": 98.5,
-        "target": 134.02,
-        "rr": 3.1,
-        "trailing_stop": 101.44,
-        "reason": "回踩量縮 (0.5x)，守住 $98.56",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "RDDT": {
-    "phase": "E",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 9.0,
     "raw_score": 9,
@@ -4168,10 +3979,11 @@
       9,
       10,
       10,
+      9,
       9
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 84.59500122070312,
     "support_dynamic": 88.44999694824219,
     "resistance": 101.7300033569336,
@@ -4182,7 +3994,7 @@
     "triggers_fired": [],
     "removed_reason": null,
     "pending_triggers": [],
-    "phase_back_count": 1
+    "phase_back_count": 0
   },
   "SKHY": {
     "phase": "D",
@@ -4196,10 +4008,11 @@
       9,
       5,
       3,
+      4,
       4
     ],
     "entered_date": "2026-12-19",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 101.91000366210938,
     "support_dynamic": 116.0199966430664,
     "resistance": 137.22999572753906,
@@ -4209,19 +4022,7 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 121.48,
-        "stop": 112.35,
-        "target": 147.83,
-        "rr": 2.9,
-        "trailing_stop": 112.66,
-        "reason": "回踩量縮 (0.6x)，守住 $116.02",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "INTC": {
@@ -4235,13 +4036,14 @@
       7,
       7,
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-22",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 49.15999984741211,
     "support_dynamic": 51.279998779296875,
-    "resistance": 63.91999816894531,
+    "resistance": 59.31999969482422,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -4254,57 +4056,47 @@
   "OKTA": {
     "phase": "D",
     "tier": "confirmed",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       9,
       12,
       12,
       12,
       12,
-      12
+      12,
+      11
     ],
     "entered_date": "2026-12-22",
-    "last_updated": "2026-12-29",
-    "support_primary": 125.5,
+    "last_updated": "2026-12-30",
+    "support_primary": 127.5999984741211,
     "support_dynamic": 191.36300659179688,
     "resistance": 244.99000549316406,
     "promote_streak": 0,
-    "demote_streak": 0,
+    "demote_streak": 1,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 230.97,
-        "stop": 212.49,
-        "target": 271.8,
-        "rr": 2.2,
-        "trailing_stop": 216.84,
-        "reason": "回踩量縮 (0.4x)，守住 $191.36",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "BX": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.1,
+    "raw_score": 5,
     "raw_history": [
       7,
       6,
       6,
       7,
       5,
-      6
+      6,
+      5
     ],
     "entered_date": "2026-12-22",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 104.50295288085937,
     "support_dynamic": 106.87999725341797,
     "resistance": 126.66999816894531,
@@ -4320,17 +4112,18 @@
   "DXCM": {
     "phase": "D",
     "tier": "confirmed",
-    "decay_score": 16.0,
-    "raw_score": 16,
+    "decay_score": 13.0,
+    "raw_score": 13,
     "raw_history": [
       13,
       14,
       14,
       15,
-      16
+      16,
+      13
     ],
     "entered_date": "2026-12-23",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 67.30000305175781,
     "support_dynamic": 74.93000030517578,
     "resistance": 86.19000244140625,
@@ -4344,19 +4137,20 @@
     "phase_back_count": 0
   },
   "PYPL": {
-    "phase": "UNKNOWN",
+    "phase": "B",
     "tier": "watch",
-    "decay_score": 10.2,
+    "decay_score": 10.0,
     "raw_score": 10,
     "raw_history": [
       8,
       9,
       11,
       12,
+      10,
       10
     ],
     "entered_date": "2026-12-23",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 42.05417111376044,
     "support_dynamic": 52.36000061035156,
     "resistance": 60.498692819343304,
@@ -4372,16 +4166,17 @@
   "SNOW": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       8,
       7,
       8,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-24",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 246.00999450683594,
     "support_dynamic": 262.3599853515625,
     "resistance": 310.239990234375,
@@ -4397,17 +4192,18 @@
   "VEEV": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 8.0,
-    "raw_score": 8,
+    "decay_score": 7.0,
+    "raw_score": 7,
     "raw_history": [
       8,
       7,
       7,
-      8
+      8,
+      7
     ],
     "entered_date": "2026-12-24",
-    "last_updated": "2026-12-29",
-    "support_primary": 172.64999389648438,
+    "last_updated": "2026-12-30",
+    "support_primary": 172.86000061035156,
     "support_dynamic": 257.6400146484375,
     "resistance": 286.5,
     "promote_streak": 0,
@@ -4422,16 +4218,17 @@
   "UBER": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       7,
       7,
       9,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-24",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 56.130001068115234,
     "support_dynamic": 56.130001068115234,
     "resistance": 72.5,
@@ -4445,23 +4242,24 @@
     "phase_back_count": 0
   },
   "BRK-B": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "confirmed",
-    "decay_score": 12.0,
-    "raw_score": 12,
+    "decay_score": 11.0,
+    "raw_score": 11,
     "raw_history": [
       7,
       11,
       12,
-      12
+      12,
+      11
     ],
     "entered_date": "2026-12-24",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 486.05999755859375,
     "support_dynamic": 549.5900268554688,
     "resistance": 587.8699951171875,
     "promote_streak": 0,
-    "demote_streak": 0,
+    "demote_streak": 1,
     "failing": false,
     "fail_days": 0,
     "triggers_fired": [],
@@ -4470,7 +4268,7 @@
     "phase_back_count": 0
   },
   "KSTR": {
-    "phase": "C",
+    "phase": "D",
     "tier": "watch",
     "decay_score": 7.0,
     "raw_score": 7,
@@ -4478,10 +4276,11 @@
       7,
       7,
       8,
+      7,
       7
     ],
     "entered_date": "2026-12-24",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 16.344999313354492,
     "support_dynamic": 18.65999984741211,
     "resistance": 19.959999084472656,
@@ -4497,16 +4296,17 @@
   "TQQQ": {
     "phase": "D",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
       7,
       7,
       7,
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-24",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 39.44176462141305,
     "support_dynamic": 42.72940855358603,
     "resistance": 54.226200222180964,
@@ -4516,34 +4316,23 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 54.01,
-        "stop": 49.69,
-        "target": 59.97,
-        "rr": 1.4,
-        "trailing_stop": 50.21,
-        "reason": "回踩量縮 (0.7x)，守住 $42.73",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "MSFT": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 8.0,
+    "raw_score": 8,
     "raw_history": [
       8,
       9,
-      9
+      9,
+      8
     ],
     "entered_date": "2026-12-25",
-    "last_updated": "2026-12-29",
-    "support_primary": 358.53117441017514,
+    "last_updated": "2026-12-30",
+    "support_primary": 366.05243511827797,
     "support_dynamic": 418.6700134277344,
     "resistance": 558.0719712336797,
     "promote_streak": 0,
@@ -4563,10 +4352,11 @@
     "raw_history": [
       8,
       10,
+      8,
       8
     ],
     "entered_date": "2026-12-25",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 197.4199981689453,
     "support_dynamic": 197.4199981689453,
     "resistance": 237.0,
@@ -4582,15 +4372,16 @@
   "JPM": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 9.0,
-    "raw_score": 9,
+    "decay_score": 10.0,
+    "raw_score": 10,
     "raw_history": [
       7,
       9,
-      9
+      9,
+      10
     ],
     "entered_date": "2026-12-25",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 288.0899963378906,
     "support_dynamic": 288.0899963378906,
     "resistance": 329.9100036621094,
@@ -4606,17 +4397,18 @@
   "NOW": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 5.95,
+    "raw_score": 5,
     "raw_history": [
       7,
-      7
+      7,
+      5
     ],
     "entered_date": "2026-12-26",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 74.23999786376953,
     "support_dynamic": 74.23999786376953,
-    "resistance": 94.56999969482422,
+    "resistance": 81.72000122070312,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -4633,10 +4425,11 @@
     "raw_score": 7,
     "raw_history": [
       7,
+      7,
       7
     ],
     "entered_date": "2026-12-26",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 149.83999633789062,
     "support_dynamic": 163.2100067138672,
     "resistance": 208.5500030517578,
@@ -4646,32 +4439,21 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": [
-      {
-        "type": "LPS",
-        "entry": 194.53,
-        "stop": 178.97,
-        "target": 231.22,
-        "rr": 2.4,
-        "trailing_stop": 181.4,
-        "reason": "回踩量縮 (0.3x)，守住 $163.21",
-        "action": "ADD 25-40%",
-        "_pending_type": "LPS"
-      }
-    ],
+    "pending_triggers": [],
     "phase_back_count": 0
   },
   "CRM": {
-    "phase": "C",
+    "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 6.0,
-    "raw_score": 6,
+    "decay_score": 5.1,
+    "raw_score": 5,
     "raw_history": [
       7,
-      6
+      6,
+      5
     ],
     "entered_date": "2026-12-26",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 152.72000122070312,
     "support_dynamic": 179.41502008821354,
     "resistance": 199.82757599458316,
@@ -4691,13 +4473,14 @@
     "raw_score": 9,
     "raw_history": [
       10,
+      9,
       9
     ],
     "entered_date": "2026-12-26",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 11.619999885559082,
     "support_dynamic": 13.559000015258789,
-    "resistance": 16.280000686645508,
+    "resistance": 15.800000190734863,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -4710,14 +4493,15 @@
   "DKNG": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 11.0,
-    "raw_score": 11,
+    "decay_score": 9.35,
+    "raw_score": 9,
     "raw_history": [
       8,
-      11
+      11,
+      9
     ],
     "entered_date": "2026-12-26",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 15.404999732971191,
     "support_dynamic": 15.404999732971191,
     "resistance": 18.309999465942383,
@@ -4733,13 +4517,14 @@
   "TWLO": {
     "phase": "UNKNOWN",
     "tier": "watch",
-    "decay_score": 7.0,
-    "raw_score": 7,
+    "decay_score": 6.0,
+    "raw_score": 6,
     "raw_history": [
-      7
+      7,
+      6
     ],
     "entered_date": "2026-12-29",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 164.47000122070312,
     "support_dynamic": 164.47000122070312,
     "resistance": 195.80999755859375,
@@ -4749,21 +4534,68 @@
     "fail_days": 0,
     "triggers_fired": [],
     "removed_reason": null,
-    "pending_triggers": []
+    "pending_triggers": [],
+    "phase_back_count": 0
   },
   "PAYP": {
-    "phase": "UNKNOWN",
+    "phase": "D",
     "tier": "watch",
-    "decay_score": 10.0,
-    "raw_score": 10,
+    "decay_score": 9.0,
+    "raw_score": 9,
     "raw_history": [
-      10
+      10,
+      9
     ],
     "entered_date": "2026-12-29",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "support_primary": 11.609999656677246,
     "support_dynamic": 12.569999694824219,
-    "resistance": 13.949999809265137,
+    "resistance": 15.25,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": [],
+    "phase_back_count": 0
+  },
+  "TMF": {
+    "phase": "D",
+    "tier": "watch",
+    "decay_score": 8.0,
+    "raw_score": 8,
+    "raw_history": [
+      8,
+      8
+    ],
+    "entered_date": "2026-12-29",
+    "last_updated": "2026-12-30",
+    "support_primary": 24.520000457763672,
+    "support_dynamic": 27.780000686645508,
+    "resistance": 30.68000030517578,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": [],
+    "phase_back_count": 0
+  },
+  "COIN": {
+    "phase": "UNKNOWN",
+    "tier": "watch",
+    "decay_score": 7.0,
+    "raw_score": 7,
+    "raw_history": [
+      7
+    ],
+    "entered_date": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "support_primary": 84.69999694824219,
+    "support_dynamic": 84.69999694824219,
+    "resistance": 111.72000122070312,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
@@ -4772,7 +4604,7 @@
     "removed_reason": null,
     "pending_triggers": []
   },
-  "TMF": {
+  "CRCL": {
     "phase": "D",
     "tier": "watch",
     "decay_score": 8.0,
@@ -4780,11 +4612,74 @@
     "raw_history": [
       8
     ],
-    "entered_date": "2026-12-29",
-    "last_updated": "2026-12-29",
-    "support_primary": 24.520000457763672,
-    "support_dynamic": 27.780000686645508,
-    "resistance": 30.68000030517578,
+    "entered_date": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "support_primary": 39.220001220703125,
+    "support_dynamic": 39.220001220703125,
+    "resistance": 51.84000015258789,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": []
+  },
+  "GME": {
+    "phase": "UNKNOWN",
+    "tier": "watch",
+    "decay_score": 7.0,
+    "raw_score": 7,
+    "raw_history": [
+      7
+    ],
+    "entered_date": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "support_primary": 17.790000915527344,
+    "support_dynamic": 20.030000686645508,
+    "resistance": 26.389999389648438,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": []
+  },
+  "STRC": {
+    "phase": "D",
+    "tier": "watch",
+    "decay_score": 8.0,
+    "raw_score": 8,
+    "raw_history": [
+      8
+    ],
+    "entered_date": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "support_primary": 76.0743293193266,
+    "support_dynamic": 87.45633692059695,
+    "resistance": 98.23867453427715,
+    "promote_streak": 0,
+    "demote_streak": 0,
+    "failing": false,
+    "fail_days": 0,
+    "triggers_fired": [],
+    "removed_reason": null,
+    "pending_triggers": []
+  },
+  "XLE": {
+    "phase": "UNKNOWN",
+    "tier": "watch",
+    "decay_score": 9.0,
+    "raw_score": 9,
+    "raw_history": [
+      9
+    ],
+    "entered_date": "2026-12-30",
+    "last_updated": "2026-12-30",
+    "support_primary": 51.96237746562085,
+    "support_dynamic": 56.33413684387127,
+    "resistance": 63.81422628646563,
     "promote_streak": 0,
     "demote_streak": 0,
     "failing": false,
